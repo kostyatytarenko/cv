@@ -11,8 +11,24 @@
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer" />
     <meta property="og:description" content="Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer working on payments, healthtech, and cross-platform products with AI coding agents." />
+    <link rel="preload" href="fonts/ibm-plex-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="fonts/ibm-plex-sans-latin-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      if (new URLSearchParams(window.location.search).get("lang") === "uk") {
+        document.documentElement.classList.add("pending-translation");
+        for (const style of ["normal", "italic"]) {
+          const preload = document.createElement("link");
+          preload.rel = "preload";
+          preload.href = `fonts/ibm-plex-sans-cyrillic-${style}.woff2`;
+          preload.as = "font";
+          preload.type = "font/woff2";
+          preload.crossOrigin = "anonymous";
+          document.head.append(preload);
+        }
+      }
+    </script>
     <link rel="stylesheet" href="styles.css" />
-    <script src="language.js" defer></script>
+    <script src="language.js" defer onerror="document.documentElement.classList.remove('pending-translation')"></script>
   </head>
   <body>
     <nav class="toolbar" aria-label="Resume controls" data-i18n-aria-label="controlsLabel">

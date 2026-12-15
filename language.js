@@ -43,4 +43,8 @@ languageButtons.forEach((button) => {
 });
 
 const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
-setLanguage(requestedLanguage, false);
+try {
+  setLanguage(requestedLanguage, false);
+} finally {
+  document.documentElement.classList.remove("pending-translation");
+}
