@@ -5,530 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer specializing in Vue, Nuxt, React, Node.js, and AI-agent workflows."
+      content="Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer working on payments, healthtech, and cross-platform products with AI coding agents."
     />
     <title>Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      href="https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxeKYbSB4Zh.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="https://fonts.gstatic.com/s/ibmplexsans/v23/zYXzKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1syxaKYbSB4ZhRNU.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYTYAKRjdNQ.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      rel="preload"
-      href="https://fonts.gstatic.com/s/ibmplexsans/v23/zYXxKVElMYYaJe8bpLHnCwDKhdTEG46kmUZQCX598fQbGYDYAKRjdNS7Iw.woff2"
-      as="font"
-      type="font/woff2"
-      crossorigin
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;display=block"
-      rel="stylesheet"
-    />
-    <style>
-      :root {
-        color-scheme: light;
-        --paper: #ffffff;
-        --canvas: #eef0f2;
-        --ink: #393939;
-        --muted: #676767;
-        --accent: #233f6d;
-        --rule: #2f4e7b;
-        --page-width: 210mm;
-        --page-height: 297mm;
-        --page-padding-block: 13.5mm;
-        --page-padding-inline: 14.5mm;
-      }
-
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
-
-      html {
-        background: var(--canvas);
-      }
-
-      body {
-        margin: 0;
-        padding: 24px;
-        color: var(--ink);
-        font-family: "IBM Plex Sans", Arial, sans-serif;
-        font-size: 9.7pt;
-        font-weight: 400;
-        line-height: 1.38;
-        -webkit-font-smoothing: antialiased;
-      }
-
-      a {
-        color: inherit;
-        text-decoration: none;
-      }
-
-      a:hover {
-        color: var(--accent);
-      }
-
-      a:focus-visible,
-      button:focus-visible {
-        outline: 2px solid var(--accent);
-        outline-offset: 3px;
-      }
-
-      p,
-      h1,
-      h2,
-      h3,
-      ul {
-        margin-top: 0;
-      }
-
-      .toolbar {
-        position: sticky;
-        z-index: 10;
-        top: 14px;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: center;
-        gap: 8px;
-        width: fit-content;
-        max-width: calc(100% - 24px);
-        margin: 0 auto 18px;
-        padding: 6px;
-        border: 1px solid #d6dbe1;
-        border-radius: 10px;
-        background: rgb(255 255 255 / 94%);
-        box-shadow: 0 6px 20px rgb(20 32 48 / 10%);
-        font-family: inherit;
-      }
-
-      .toolbar button,
-      .toolbar__print {
-        display: inline-block;
-        border: 0;
-        border-radius: 6px;
-        padding: 8px 11px;
-        background: transparent;
-        color: #4d5865;
-        cursor: pointer;
-        font: inherit;
-        font-size: 12px;
-        font-weight: 500;
-        line-height: normal;
-      }
-
-      .toolbar button[aria-pressed="true"],
-      .toolbar__print {
-        background: var(--accent);
-        color: #fff;
-      }
-
-      .toolbar__print:hover {
-        color: #fff;
-      }
-
-      .toolbar__divider {
-        width: 1px;
-        height: 24px;
-        margin: 0 4px;
-        background: #d4dae1;
-      }
-
-      .resume {
-        display: grid;
-        gap: 24px;
-      }
-
-      .page {
-        width: var(--page-width);
-        min-height: var(--page-height);
-        margin: 0 auto;
-        padding: var(--page-padding-block) var(--page-padding-inline);
-        background: var(--paper);
-        box-shadow: 0 12px 38px rgb(37 49 63 / 14%);
-      }
-
-      .page-header {
-        margin-bottom: 7.5mm;
-        text-align: center;
-      }
-
-      .page-header h1 {
-        margin-bottom: 1mm;
-        color: var(--accent);
-        font-size: 24pt;
-        font-weight: 500;
-        letter-spacing: 1.8px;
-        line-height: 1;
-        text-transform: uppercase;
-      }
-
-      .page-header__role {
-        margin-bottom: 1.3mm;
-        color: var(--muted);
-        font-size: 13pt;
-        font-weight: 300;
-        font-style: italic;
-        line-height: 1.2;
-      }
-
-      .page-header__contact,
-      .page-header__location {
-        margin-bottom: 0;
-        color: #5d5d5d;
-        font-size: 9.2pt;
-      }
-
-      .page-header__contact {
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 0 7px;
-      }
-
-      .page-header__contact a + a::before {
-        margin-right: 7px;
-        color: #777;
-        content: "|";
-      }
-
-      .page-header__location {
-        margin-top: 0.6mm;
-        font-style: italic;
-      }
-
-      .section {
-        margin-top: 4.7mm;
-      }
-
-      .section:first-child {
-        margin-top: 0;
-      }
-
-      .section-title {
-        margin-bottom: 2.2mm;
-        padding-bottom: 1.05mm;
-        border-bottom: 1.2pt solid var(--rule);
-        color: var(--accent);
-        font-size: 12.2pt;
-        font-weight: 500;
-        letter-spacing: 0.8px;
-        line-height: 1;
-        text-transform: uppercase;
-      }
-
-      .summary {
-        margin-bottom: 0;
-      }
-
-      .skills {
-        display: grid;
-        gap: 0.7mm;
-      }
-
-      .skills p {
-        margin-bottom: 0;
-      }
-
-      .skills strong {
-        font-weight: 500;
-      }
-
-      .job + .job {
-        margin-top: 3.9mm;
-      }
-
-      .job__heading {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) auto;
-        gap: 6mm;
-        align-items: baseline;
-      }
-
-      .job h3,
-      .education h3 {
-        margin-bottom: 0;
-        color: var(--accent);
-        font-size: 10.7pt;
-        font-weight: 500;
-        line-height: 1.2;
-      }
-
-      .job__date {
-        margin-bottom: 0;
-        font-size: 9.5pt;
-        font-weight: 500;
-        white-space: nowrap;
-      }
-
-      .job__company {
-        margin: 0.3mm 0 1.5mm;
-        color: var(--muted);
-        font-style: italic;
-      }
-
-      .job__company a {
-        border-bottom: 0.5pt solid #a9b2bd;
-      }
-
-      .job ul {
-        margin-bottom: 0;
-        padding-left: 7mm;
-      }
-
-      .job li {
-        padding-left: 1.5mm;
-      }
-
-      .job li + li {
-        margin-top: 1.5mm;
-      }
-
-      .job li::marker {
-        color: var(--accent);
-        font-size: 0.75em;
-      }
-
-      .job__stack {
-        margin: 1.4mm 0 0;
-        color: var(--muted);
-        font-size: 9.2pt;
-        font-style: italic;
-      }
-
-      .job__projects {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 1mm 3.5mm;
-        margin-top: 1.2mm;
-        font-size: 9.2pt;
-      }
-
-      .job__projects a {
-        border-bottom: 0.5pt solid #8997aa;
-        color: var(--accent);
-        font-weight: 500;
-      }
-
-      .job__projects a::after {
-        display: inline-block;
-        margin-left: 0.2em;
-        content: "↗";
-        font-size: 0.75em;
-        line-height: 1;
-        vertical-align: 0.18em;
-      }
-
-      .job__project-groups {
-        display: grid;
-        gap: 1.5mm;
-        margin-top: 1.2mm;
-      }
-
-      .job__project-group {
-        min-width: 0;
-      }
-
-      .job__project-label {
-        margin: 0 0 0.4mm;
-        color: var(--muted);
-        font-size: 9.2pt;
-        font-weight: 400;
-      }
-
-      .job__project-group .job__projects {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.6mm 5mm;
-        margin-top: 0;
-      }
-
-      .job__project-group .job__projects a {
-        width: fit-content;
-      }
-
-      .page--second {
-        padding-top: 15mm;
-      }
-
-      .education-grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 9mm;
-      }
-
-      .education p {
-        margin: 0.6mm 0 0;
-      }
-
-      .education a {
-        border-bottom: 0.5pt solid #a9b2bd;
-      }
-
-      .education__meta {
-        color: var(--muted);
-        font-style: italic;
-      }
-
-      @media screen and (max-width: 860px) {
-        body {
-          padding: 0;
-          font-size: 16px;
-        }
-
-        .toolbar {
-          top: 8px;
-          margin-bottom: 8px;
-        }
-
-        .resume {
-          gap: 0;
-        }
-
-        .page {
-          width: 100%;
-          min-height: 0;
-          padding: 38px clamp(22px, 6vw, 52px);
-          box-shadow: none;
-        }
-
-        .page-header {
-          margin-bottom: 36px;
-        }
-
-        .page-header h1 {
-          font-size: clamp(31px, 8vw, 44px);
-        }
-
-        .page-header__role {
-          font-size: 21px;
-        }
-
-        .page-header__contact,
-        .page-header__location {
-          font-size: 14px;
-        }
-
-        .section {
-          margin-top: 34px;
-        }
-
-        .section-title {
-          margin-bottom: 14px;
-          padding-bottom: 7px;
-          font-size: 19px;
-        }
-
-        .skills {
-          gap: 6px;
-        }
-
-        .job + .job {
-          margin-top: 28px;
-        }
-
-        .job__heading {
-          display: block;
-        }
-
-        .job h3,
-        .education h3 {
-          font-size: 17px;
-        }
-
-        .job__date {
-          margin-top: 4px;
-          font-size: 14px;
-        }
-
-        .job__company {
-          margin: 3px 0 9px;
-        }
-
-        .job__stack,
-        .job__projects,
-        .job__project-label {
-          font-size: 14px;
-        }
-
-        .education-grid {
-          grid-template-columns: 1fr;
-          gap: 24px;
-        }
-      }
-
-      @page {
-        size: A4;
-        margin: 0;
-      }
-
-      @media print {
-        html,
-        body {
-          background: #fff;
-        }
-
-        body {
-          padding: 0;
-        }
-
-        .toolbar {
-          display: none;
-        }
-
-        .resume {
-          display: block;
-        }
-
-        .page {
-          width: 210mm;
-          height: 296mm;
-          min-height: 0;
-          margin: 0;
-          box-shadow: none;
-        }
-
-        .page + .page {
-          break-before: page;
-          page-break-before: always;
-        }
-      }
-    </style>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer" />
+    <meta property="og:description" content="Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer working on payments, healthtech, and cross-platform products with AI coding agents." />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="language.js" defer></script>
   </head>
   <body>
     <nav class="toolbar" aria-label="Resume controls" data-i18n-aria-label="controlsLabel">
       <button type="button" data-language="en" aria-pressed="true" lang="en">EN</button>
       <button type="button" data-language="uk" aria-pressed="false" lang="uk">UA</button>
-      <span class="toolbar__divider" aria-hidden="true"></span>
-      <a
-        class="toolbar__print"
-        href="Kostiantyn-Tytarenko-Senior-Full-Stack-Product-Engineer-EN.pdf"
-        download
-        data-pdf-download
-        data-i18n="savePdf"
-      >Save as PDF</a>
+      <a href="Kostiantyn-Tytarenko-Senior-Full-Stack-Product-Engineer-EN.pdf" download data-pdf-download data-i18n="savePdf">Save as PDF</a>
     </nav>
 
-    <main class="resume" aria-label="Resume of Kostiantyn Tytarenko" data-i18n-aria-label="resumeLabel">
+    <main aria-label="Resume of Kostiantyn Tytarenko" data-i18n-aria-label="resumeLabel">
       <article class="page">
         <header class="page-header">
           <h1 data-i18n="name">Kostiantyn Tytarenko</h1>
@@ -538,26 +31,27 @@
             <a href="https://linkedin.com/in/kostiantyn-tytarenko-747028414">LinkedIn</a>
             <a href="https://github.com/kostyatytarenko">GitHub</a>
           </p>
-          <p class="page-header__location" data-i18n="location">Ukraine (EET/EEST) — Remote · EU working hours · B2B/Contract</p>
+          <p class="page-header__location" data-i18n="location">Ukraine (EET/EEST) · Remote · EU working hours · B2B / Contract</p>
         </header>
 
         <section class="section" aria-labelledby="summary-title">
-          <h2 class="section-title" id="summary-title" data-i18n="summaryTitle">Summary</h2>
-          <p class="summary" data-i18n="summary">
-            Senior Full-Stack Engineer with 9+ years of experience across payment platforms, healthtech systems, and cross-platform consumer products. I turn ambiguous requirements into reliable software and own delivery from architecture and estimates through release and long-term support. Deepest in TypeScript, Vue/Nuxt, Node.js, and PostgreSQL; open to Senior product roles, remote within EU hours.
-          </p>
+          <h2 class="section-title" id="summary-title" data-i18n="summaryTitle">Profile</h2>
+          <p class="summary" data-i18n="summary">I’m a senior full-stack and product engineer with 9+ years of experience building software for payments, healthtech, education, and consumer products. I own delivery from requirements and system design through implementation, testing, deployment, and production support. I work primarily with TypeScript, Vue/Nuxt, Node.js, and PostgreSQL.</p>
+          <p class="summary" data-i18n="summaryApproach">AI agents are part of my daily engineering workflow. I define the scope and acceptance criteria, then use agents such as Codex and Claude Code to work on independent tasks in parallel and help with implementation, testing, and review. This speeds up delivery and helps identify overlooked edge cases while I remain responsible for architecture, code quality, and releases.</p>
         </section>
 
         <section class="section" aria-labelledby="skills-title">
-          <h2 class="section-title" id="skills-title" data-i18n="skillsTitle">Core Skills</h2>
+          <h2 class="section-title" id="skills-title" data-i18n="skillsTitle">Skills</h2>
           <div class="skills">
-            <p><strong data-i18n="frontendSkills">Frontend:</strong> TypeScript, JavaScript, Vue 3, Nuxt, React, accessibility, Web Vitals</p>
-            <p><strong data-i18n="backendSkills">Backend &amp; Data:</strong> Node.js, Nitro, PostgreSQL, Supabase, REST APIs, OAuth/JWT, payments, webhooks</p>
-            <p><strong data-i18n="qualitySkills">Infrastructure &amp; Operations:</strong> AWS S3/CloudFront, Supabase Cloud, Docker, GitHub Actions CI/CD, Sentry, structured logging, health checks</p>
-            <p><strong data-i18n="testingSkills">Testing:</strong> Vitest, Jest, Playwright, 20+ critical E2E scenarios, release verification</p>
+            <p><strong data-i18n="architectureSkills">Engineering &amp; Architecture:</strong> <span data-i18n="architectureSkillsDetail">System and API design, data modeling, performance optimization</span></p>
+            <p><strong data-i18n="deliverySkills">Product &amp; Delivery:</strong> <span data-i18n="deliverySkillsDetail">Requirements analysis, technical estimation, technical leadership, release management</span></p>
+            <p><strong data-i18n="aiSkills">AI-Assisted Engineering:</strong> <span data-i18n="aiSkillsDetail">Task decomposition, parallel agent workflows, AI-assisted testing, engineer-led code review</span></p>
+            <p><strong data-i18n="frontendSkills">Frontend:</strong> TypeScript, JavaScript, Vue 3, Nuxt, React, Next.js, accessibility, Web Vitals</p>
+            <p><strong data-i18n="backendSkills">Backend &amp; Data:</strong> Node.js, Nitro, NestJS, Fastify, PostgreSQL, Supabase, REST APIs, OAuth/JWT, payments, webhooks</p>
+            <p><strong data-i18n="qualitySkills">Infrastructure &amp; Operations:</strong> Docker, AWS S3/CloudFront, Supabase Cloud, GitHub Actions CI/CD, Sentry, structured logging, health checks</p>
+            <p><strong data-i18n="testingSkills">Testing:</strong> Vitest, Jest, Playwright, end-to-end testing, release verification</p>
             <p><strong data-i18n="mobileSkills">Mobile:</strong> Capacitor, shared web/iOS/Android product architecture, store releases</p>
-            <p><strong data-i18n="aiSkills">AI-agent workflows:</strong> Codex, Claude Code, scoped delegation, parallel agents, spec-driven implementation, automated verification</p>
-            <p><strong data-i18n="languages">Languages:</strong> <span data-i18n="languageList">English (B1 — routine work conversations, technical documentation, and async written communication), Ukrainian and Russian (Native)</span></p>
+            <p><strong data-i18n="languages">Languages:</strong> <span data-i18n="languageList">English (B1 — routine work conversations, technical documentation, and async written communication), Ukrainian and Russian (native)</span></p>
           </div>
         </section>
 
@@ -567,36 +61,114 @@
             <article class="job">
               <div class="job__heading">
                 <h3 data-i18n="cookieRole">Senior Full-Stack Engineer · Full-time</h3>
-                <p class="job__date" data-i18n="cookieDate">June 2021 — Present</p>
+                <p class="job__date" data-i18n="cookieDate">2022 — Present</p>
               </div>
               <p class="job__company">
                 <a href="https://thecookielabs.com/" target="_blank" rel="noreferrer">The Cookie Labs</a>
                 <span data-i18n="cookieEmployment"> — Remote · Digital product studio serving EU NGOs, healthtech, and consumer brands</span>
               </p>
               <ul>
-                <li data-i18n="cookieBullet1">Owned architecture, estimates, delivery risk, and release decisions across 30+ launches and up to 4 parallel projects; 27 of 29 tracked milestones shipped within approved delivery hours.</li>
-                <li data-i18n="cookieBullet2">Led 3–5 engineers and mentored 3 to independent feature ownership; review standards cut median pull-request turnaround from 2.0 to 0.9 business days.</li>
-                <li data-i18n="cookieBullet3">Built PostgreSQL/Supabase data models and Nitro/Node.js payment endpoints with idempotency keys, transactions, and replay-safe webhooks.</li>
-                <li data-i18n="cookieBullet4">Improved selected high-traffic pages from 3.8s to 2.1s LCP and raised Lighthouse performance scores from 62 to 90 through rendering, asset, and AWS S3/CloudFront delivery optimizations.</li>
-                <li data-i18n="cookieBullet5">Shipped the freii product to web, iOS, and Android with 85% shared Vue/Nuxt code, halving cross-platform feature effort versus separate implementations.</li>
-                <li data-i18n="cookieBullet6">Introduced AI-agent workflows for scoped implementation, parallel analysis, and automated verification while retaining mandatory human review and release accountability.</li>
+                <li data-i18n="cookieBullet1">Led technical delivery across concurrent projects. Estimated project scope, defined technical architecture, and managed release risks and production support.</li>
+                <li data-i18n="cookieBullet2">Coordinated implementation across the team, established code review practices, and made technical decisions about API and data design.</li>
+                <li data-i18n="cookieBullet4">Optimized rendering, asset loading, and AWS S3/CloudFront delivery on high-traffic pages.</li>
               </ul>
               <p class="job__stack">Vue 3 · Nuxt · React · Nitro · TypeScript · Node.js · PostgreSQL · Supabase · Docker</p>
+
+              <section class="job__section" aria-labelledby="projects-title">
+                <h4 id="projects-title" data-i18n="projectsTitle">Projects</h4>
+                <div class="job__project-groups">
+                  <section class="job__project-group" aria-labelledby="fundraising-projects">
+                    <h5 class="job__project-label" id="fundraising-projects" data-i18n="fundraisingProjectsLabel">Fundraising &amp; payments</h5>
+                    <p class="summary" data-i18n="selectedFundraisingDetail">Built donation checkouts and payment integrations. Used PostgreSQL transactions and idempotent webhooks to handle repeated provider events.</p>
+                    <div class="job__projects">
+                      <a href="https://www.cbm.de/geschenkspende/" target="_blank" rel="noreferrer">CBM</a>
+                      <a href="https://hilfsgut.aerzte-ohne-grenzen.at/" target="_blank" rel="noreferrer">Doctors Without Borders</a>
+                      <a href="https://spendenshop.aga-artenschutz.de/" target="_blank" rel="noreferrer">AGA</a>
+                      <a href="https://unwomen.de/" target="_blank" rel="noreferrer">UN Women</a>
+                      <a href="https://www.menschenfuermenschen.de/" target="_blank" rel="noreferrer">Menschen für Menschen</a>
+                      <a href="https://fundraisingbox.com/" target="_blank" rel="noreferrer">FundraisingBox</a>
+                      <a href="https://gutes-tun.frauenkirche-dresden.de/" target="_blank" rel="noreferrer">Frauenkirche Dresden</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="education-projects">
+                    <h5 class="job__project-label" id="education-projects" data-i18n="educationProjectsLabel">Education</h5>
+                    <p class="summary" data-i18n="selectedFreiiDetail">Built web and mobile features for freii, a media literacy program used in German schools, sharing Vue/Nuxt code across web, iOS, and Android with Capacitor.</p>
+                    <div class="job__projects">
+                      <a href="https://freii.de/" target="_blank" rel="noreferrer">freii</a>
+                      <a href="https://apps.apple.com/us/app/freii/id6758774473" target="_blank" rel="noreferrer">App Store</a>
+                      <a href="https://play.google.com/store/apps/details?id=de.freii.app&amp;hl=en" target="_blank" rel="noreferrer">Google Play</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="healthtech-projects">
+                    <h5 class="job__project-label" id="healthtech-projects" data-i18n="healthTechProjectsLabel">Medical technology</h5>
+                    <p class="summary" data-i18n="selectedHealthDetail">Worked on web projects for medical imaging and radiation protection companies.</p>
+                    <div class="job__projects">
+                      <a href="https://www.vivascope.de/" target="_blank" rel="noreferrer">VivaScope</a>
+                      <a href="https://mavig.de/" target="_blank" rel="noreferrer">MAVIG</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="experiences-projects">
+                    <h5 class="job__project-label" id="experiences-projects" data-i18n="experiencesProjectsLabel">Interactive experiences &amp; campaigns</h5>
+                    <div class="job__projects">
+                      <a href="https://zaepfleweg.rothaus.de/" target="_blank" rel="noreferrer">ZÄPFLE Weg</a>
+                      <a href="https://fcbayern.com/kidsclub/de/news/2025/05/fcbb-kids-app" target="_blank" rel="noreferrer">FCBB Kids</a>
+                      <a href="https://thebestnightsofyourlife.de/" target="_blank" rel="noreferrer">Jägermeister Best Nights</a>
+                      <a href="https://thecookielabs.com/cases/from-foot-traffic-to-story-flow" target="_blank" rel="noreferrer">IAA Mobility</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="editorial-projects">
+                    <h5 class="job__project-label" id="editorial-projects" data-i18n="editorialProjectsLabel">Publishing &amp; architecture</h5>
+                    <div class="job__projects">
+                      <a href="https://progress-magazine.strabag.com/" target="_blank" rel="noreferrer">Strabag Progress</a>
+                      <a href="https://toposmagazine.com/" target="_blank" rel="noreferrer">Topos Magazine</a>
+                      <a href="https://mappe.de/" target="_blank" rel="noreferrer">Mappe</a>
+                      <a href="https://www.nxt-a.de/" target="_blank" rel="noreferrer">NXT A</a>
+                      <a href="https://nowherearchitekten.de/" target="_blank" rel="noreferrer">NO W HERE</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="venues-projects">
+                    <h5 class="job__project-label" id="venues-projects" data-i18n="venuesProjectsLabel">Visitor destinations</h5>
+                    <div class="job__projects">
+                      <a href="https://www.meersburg-therme.de/" target="_blank" rel="noreferrer">Meersburg Therme</a>
+                      <a href="https://www.lago-konstanz.de/" target="_blank" rel="noreferrer">LAGO Konstanz</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="commerce-projects">
+                    <h5 class="job__project-label" id="commerce-projects" data-i18n="commerceProjectsLabel">Online stores</h5>
+                    <div class="job__projects">
+                      <a href="https://www.superga.com/" target="_blank" rel="noreferrer">Superga</a>
+                      <a href="https://www.sebago.com/" target="_blank" rel="noreferrer">Sebago</a>
+                    </div>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="business-projects">
+                    <h5 class="job__project-label" id="business-projects" data-i18n="businessProjectsLabel">Corporate websites</h5>
+                    <div class="job__projects">
+                      <a href="https://www.progenium.com/" target="_blank" rel="noreferrer">Progenium</a>
+                      <a href="https://www.schindlerparent.de/" target="_blank" rel="noreferrer">Schindler Parent</a>
+                      <a href="https://avantgarde-acoustic.de/" target="_blank" rel="noreferrer">Avantgarde Acoustic</a>
+                      <a href="https://www.emp-assets.de/" target="_blank" rel="noreferrer">EMP Assets</a>
+                      <a href="https://bschmid-personalberatung.de/" target="_blank" rel="noreferrer">Barbara Schmid</a>
+                      <a href="https://engel-zimmermann.de/" target="_blank" rel="noreferrer">Engel &amp; Zimmermann</a>
+                      <a href="https://bebplus.de/" target="_blank" rel="noreferrer">BEB+</a>
+                    </div>
+                  </section>
+                </div>
+              </section>
             </article>
 
             <article class="job">
               <div class="job__heading">
-                <h3 data-i18n="upstaffRole">Full-Stack Engineer · Contract / Part-time</h3>
-                <p class="job__date" data-i18n="upstaffDate">December 2019 — October 2024</p>
+                <h3 data-i18n="upstaffRole">Full-Stack Engineer · Full-time</h3>
+                <p class="job__date" data-i18n="upstaffDate">2019 — 2022</p>
               </div>
               <p class="job__company">
                 <a href="https://upstaff.com/" target="_blank" rel="noreferrer">Upstaff</a>
-                <span data-i18n="upstaffEmployment"> — Primary contract, later part-time</span>
               </p>
               <ul>
-                <li data-i18n="upstaffBullet1">Expanded from Vue frontend ownership on an internal operations platform to cross-stack delivery of the public product with WordPress as its CMS.</li>
-                <li data-i18n="upstaffBullet2">Built Chrome extensions and browser automation tools, and delivered backend features with Python and PostgreSQL.</li>
-                <li data-i18n="upstaffBullet3">Owned performance, technical SEO, and reproducible Docker delivery across the product.</li>
+                <li data-i18n="upstaffBullet1">Started with the Vue frontend for an internal operations platform and took on full-stack work on the public product, which used WordPress for content management.</li>
+                <li data-i18n="upstaffBullet2">Built Chrome extensions and browser automation tools and implemented backend features with Python and PostgreSQL.</li>
+                <li data-i18n="upstaffBullet3">Improved page performance and technical SEO.</li>
+                <li data-i18n="upstaffBullet4">Packaged the application in Docker containers for reproducible deployments.</li>
               </ul>
               <p class="job__stack">Vue · WordPress · PHP · Python · PostgreSQL · Docker</p>
               <div class="job__projects" aria-label="Upstaff products" data-i18n-aria-label="upstaffProjectsLabel">
@@ -604,18 +176,10 @@
                 <a href="https://upstaff.com/tools" target="_blank" rel="noreferrer">Upstaff Tools</a>
               </div>
             </article>
-          </div>
-        </section>
-      </article>
-
-      <article class="page page--second">
-        <section class="section" aria-labelledby="experience-continued-title">
-          <h2 class="section-title" id="experience-continued-title" data-i18n="experienceContinuedTitle">Professional Experience — Continued</h2>
-          <div>
             <article class="job">
               <div class="job__heading">
                 <h3 data-i18n="dmdRole">Full-Stack Engineer · Part-time</h3>
-                <p class="job__date" data-i18n="dmdDate">November 2018 — October 2019</p>
+                <p class="job__date" data-i18n="dmdDate">2018 — 2019</p>
               </div>
               <p class="job__company" data-i18n="dmdCompany">DMD Binary — Concurrent with JetBrain</p>
               <ul>
@@ -630,13 +194,13 @@
             <article class="job">
               <div class="job__heading">
                 <h3 data-i18n="jetRole">Full-Stack Engineer (WordPress) · Full-time</h3>
-                <p class="job__date" data-i18n="jetDate">June 2017 — August 2019</p>
+                <p class="job__date" data-i18n="jetDate">2017 — 2019</p>
               </div>
               <p class="job__company">
                 <a href="https://jet-brain.com/" target="_blank" rel="noreferrer">JetBrain</a>
               </p>
               <ul>
-                <li data-i18n="jetBullet1">Delivered 10+ production websites and introduced Vue.js interfaces backed by WordPress REST APIs.</li>
+                <li data-i18n="jetBullet1">Built and launched client websites and introduced Vue interfaces backed by the WordPress REST API.</li>
               </ul>
               <div class="job__projects" aria-label="JetBrain projects" data-i18n-aria-label="jetProjectsLabel">
                 <a href="https://jet-brain.com/" target="_blank" rel="noreferrer">JetBrain</a>
@@ -654,112 +218,18 @@
           </div>
         </section>
 
-        <section class="section" aria-labelledby="cases-title">
-          <h2 class="section-title" id="cases-title" data-i18n="casesTitle">Selected Engineering Cases</h2>
-          <div>
-            <article class="job">
-              <div class="job__heading">
-                <h3 data-i18n="paymentsCaseTitle">Donation Checkout &amp; Backend Integration</h3>
-                <p class="job__date" data-i18n="paymentsCaseScope">25k/year · 8× campaign peaks</p>
-              </div>
-              <ul>
-                <li data-i18n="paymentsCaseBullet1">Challenge — multiple brands and providers needed accessible checkout and reliable transaction-status synchronization.</li>
-                <li data-i18n="paymentsCaseBullet2">Architecture — separated Nuxt UI from Nitro/Node.js endpoints; used server validation, database transactions, and unique provider-event records.</li>
-                <li data-i18n="paymentsCaseBullet3">Reliability — made webhooks idempotent and replay-safe, normalized provider states, and automated 20+ payment and failure scenarios.</li>
-                <li data-i18n="paymentsCaseBullet4">Result — processed 25,000 annual donations for 6+ organizations and 8× campaign traffic spikes without duplicate state transitions; support incidents fell 38% within 12 months.</li>
-              </ul>
-            </article>
-
-            <article class="job">
-              <div class="job__heading">
-                <h3 data-i18n="crossPlatformCaseTitle">Cross-Platform Consumer Product</h3>
-                <p class="job__date">Web · iOS · Android</p>
-              </div>
-              <ul>
-                <li data-i18n="crossPlatformCaseBullet1">Challenge — ship one consistent product across three platforms without three separate implementations.</li>
-                <li data-i18n="crossPlatformCaseBullet2">Decision — chose Capacitor over separate native apps to reuse Vue/Nuxt domain logic, API access, state, and UI.</li>
-                <li data-i18n="crossPlatformCaseBullet3">Trade-off — accepted an adapter boundary for native plugins, platform configuration, and store releases.</li>
-                <li data-i18n="crossPlatformCaseBullet4">Result — 85% shared code serves all three platforms and halved cross-platform feature delivery effort, while retaining room for native exceptions.</li>
-              </ul>
-            </article>
-          </div>
-        </section>
-
-        <section class="section" aria-labelledby="portfolio-title">
-          <h2 class="section-title" id="portfolio-title" data-i18n="portfolioTitle">Cookie Labs — Additional Client Launch Archive</h2>
-          <p class="job__company" data-i18n="portfolioIntro">ZÄPFLE Weg: React · MSF/UN Women: donations · VivaScope/MAVIG: healthtech · freii: cross-platform</p>
-          <div class="job__project-groups">
-            <div class="job__project-group">
-              <div class="job__projects" aria-label="Fundraising platforms" data-i18n-aria-label="fundraisingProjectsLabel">
-                <a href="https://www.cbm.de/geschenkspende/" target="_blank" rel="noreferrer">CBM</a>
-                <a href="https://hilfsgut.aerzte-ohne-grenzen.at/" target="_blank" rel="noreferrer">Doctors Without Borders</a>
-                <a href="https://spendenshop.aga-artenschutz.de/" target="_blank" rel="noreferrer">AGA</a>
-                <a href="https://unwomen.de/" target="_blank" rel="noreferrer">UN Women</a>
-                <a href="https://www.menschenfuermenschen.de/" target="_blank" rel="noreferrer">Menschen für Menschen</a>
-                <a href="https://fundraisingbox.com/" target="_blank" rel="noreferrer">FundraisingBox</a>
-                <a href="https://gutes-tun.frauenkirche-dresden.de/" target="_blank" rel="noreferrer">Frauenkirche Dresden</a>
-              </div>
-            </div>
-            <div class="job__project-group">
-              <div class="job__projects" aria-label="Medical technology platforms" data-i18n-aria-label="healthTechProjectsLabel">
-                <a href="https://www.vivascope.de/" target="_blank" rel="noreferrer">VivaScope</a>
-                <a href="https://mavig.de/" target="_blank" rel="noreferrer">MAVIG</a>
-              </div>
-            </div>
-            <div class="job__project-group">
-              <div class="job__projects" aria-label="Corporate and professional-service websites" data-i18n-aria-label="platformProjectsLabel">
-                <a href="https://www.progenium.com/" target="_blank" rel="noreferrer">Progenium</a>
-                <a href="https://www.schindlerparent.de/" target="_blank" rel="noreferrer">Schindler Parent</a>
-                <a href="https://avantgarde-acoustic.de/" target="_blank" rel="noreferrer">Avantgarde Acoustic</a>
-                <a href="https://www.nxt-a.de/" target="_blank" rel="noreferrer">NXT A</a>
-                <a href="https://www.emp-assets.de/" target="_blank" rel="noreferrer">EMP Assets</a>
-                <a href="https://bschmid-personalberatung.de/" target="_blank" rel="noreferrer">Barbara Schmid</a>
-                <a href="https://engel-zimmermann.de/" target="_blank" rel="noreferrer">Engel &amp; Zimmermann</a>
-                <a href="https://bebplus.de/" target="_blank" rel="noreferrer">BEB+</a>
-              </div>
-            </div>
-            <div class="job__project-group">
-              <div class="job__projects" aria-label="Editorial, architecture, and destination platforms" data-i18n-aria-label="editorialProjectsLabel">
-                <a href="https://progress-magazine.strabag.com/" target="_blank" rel="noreferrer">Strabag Progress</a>
-                <a href="https://toposmagazine.com/" target="_blank" rel="noreferrer">Topos</a>
-                <a href="https://www.meersburg-therme.de/" target="_blank" rel="noreferrer">Meersburg Therme</a>
-                <a href="https://nowherearchitekten.de/" target="_blank" rel="noreferrer">NO W HERE</a>
-                <a href="https://www.lago-konstanz.de/" target="_blank" rel="noreferrer">LAGO Konstanz</a>
-                <a href="https://mappe.de/" target="_blank" rel="noreferrer">Mappe</a>
-              </div>
-            </div>
-            <div class="job__project-group">
-              <div class="job__projects" aria-label="Online stores" data-i18n-aria-label="commerceProjectsLabel">
-                <a href="https://www.superga.com/" target="_blank" rel="noreferrer">Superga</a>
-                <a href="https://www.sebago.com/" target="_blank" rel="noreferrer">Sebago</a>
-              </div>
-            </div>
-            <div class="job__project-group">
-              <div class="job__projects" aria-label="Interactive products and brand experiences" data-i18n-aria-label="entertainmentProjectsLabel">
-                <a href="https://zaepfleweg.rothaus.de/" target="_blank" rel="noreferrer">ZÄPFLE Weg</a>
-                <a href="https://www.fcbb-kids.de/" target="_blank" rel="noreferrer">FCBB Kids</a>
-                <a href="https://thebestnightsofyourlife.de/" target="_blank" rel="noreferrer">Jägermeister Best Nights</a>
-                <a href="https://iaa.schnizzl.io/" target="_blank" rel="noreferrer">IAA</a>
-                <a href="https://freii.de/" target="_blank" rel="noreferrer">freii Website</a>
-                <a href="https://apps.apple.com/us/app/freii/id6758774473" target="_blank" rel="noreferrer">freii App Store</a>
-                <a href="https://play.google.com/store/apps/details?id=de.freii.app&amp;hl=en" target="_blank" rel="noreferrer">freii Google Play</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
         <section class="section education" aria-labelledby="education-title">
           <h2 class="section-title" id="education-title" data-i18n="educationTitle">Education</h2>
           <div class="education-grid">
             <article>
               <h3 data-i18n="engineering">Welding Engineering</h3>
               <p><a href="http://eng.dgma.donetsk.ua/" target="_blank" rel="noreferrer" data-i18n="academy">Donbas State Engineering Academy</a></p>
-              <p class="education__meta"><span data-i18n="engineeringDegree">Engineering degree</span> · 2006–2011</p>
+              <p class="education__meta"><span data-i18n="engineeringDegree">Master’s degree</span> · 2006–2011</p>
             </article>
             <article>
-              <h3 data-i18n="economics">Specialist in Enterprise Economics</h3>
+              <h3 data-i18n="economics">Enterprise Economics</h3>
               <p><a href="http://eng.dgma.donetsk.ua/" target="_blank" rel="noreferrer" data-i18n="academy">Donbas State Engineering Academy</a></p>
-              <p class="education__meta"><span data-i18n="economicsDegree">Economics degree</span> · 2008–2012</p>
+              <p class="education__meta"><span data-i18n="economicsDegree">Master’s degree</span> · 2008–2012</p>
             </article>
           </div>
         </section>
@@ -770,202 +240,143 @@
       const translations = {
         en: {
           title: "Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer",
-          pdfFilename: "Kostiantyn-Tytarenko-Senior-Full-Stack-Product-Engineer-EN",
-          description: "Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer specializing in Vue, Nuxt, React, Node.js, and AI-agent workflows.",
+          description: "Kostiantyn Tytarenko — Senior Full-Stack / Product Engineer working on payments, healthtech, and cross-platform products with AI coding agents.",
           controlsLabel: "Resume controls",
-          resumeLabel: "Resume of Kostiantyn Tytarenko",
           savePdf: "Save as PDF",
+          pdfFilename: "Kostiantyn-Tytarenko-Senior-Full-Stack-Product-Engineer-EN.pdf",
+          resumeLabel: "Resume of Kostiantyn Tytarenko",
           name: "Kostiantyn Tytarenko",
           role: "Senior Full-Stack / Product Engineer",
-          location: "Ukraine (EET/EEST) — Remote · EU working hours · B2B/Contract",
-          summaryTitle: "Summary",
-          summary: "Senior Full-Stack Engineer with 9+ years of experience across payment platforms, healthtech systems, and cross-platform consumer products. I turn ambiguous requirements into reliable software and own delivery from architecture and estimates through release and long-term support. Deepest in TypeScript, Vue/Nuxt, Node.js, and PostgreSQL; open to Senior product roles, remote within EU hours.",
-          skillsTitle: "Core Skills",
+          location: "Ukraine (EET/EEST) · Remote · EU working hours · B2B / Contract",
+          summaryTitle: "Profile",
+          summary: "I’m a senior full-stack and product engineer with 9+ years of experience building software for payments, healthtech, education, and consumer products. I own delivery from requirements and system design through implementation, testing, deployment, and production support. I work primarily with TypeScript, Vue/Nuxt, Node.js, and PostgreSQL.",
+          summaryApproach: "AI agents are part of my daily engineering workflow. I define the scope and acceptance criteria, then use agents such as Codex and Claude Code to work on independent tasks in parallel and help with implementation, testing, and review. This speeds up delivery and helps identify overlooked edge cases while I remain responsible for architecture, code quality, and releases.",
+          skillsTitle: "Skills",
           frontendSkills: "Frontend:",
           backendSkills: "Backend & Data:",
           qualitySkills: "Infrastructure & Operations:",
           testingSkills: "Testing:",
-          aiSkills: "AI-agent workflows:",
           mobileSkills: "Mobile:",
           languages: "Languages:",
-          languageList: "English (B1 — routine work conversations, technical documentation, and async written communication), Ukrainian and Russian (Native)",
+          languageList: "English (B1 — routine work conversations, technical documentation, and async written communication), Ukrainian and Russian (native)",
           experienceTitle: "Professional Experience",
-          experienceContinuedTitle: "Professional Experience — Continued",
           cookieRole: "Senior Full-Stack Engineer · Full-time",
-          upstaffRole: "Full-Stack Engineer · Contract / Part-time",
+          upstaffRole: "Full-Stack Engineer · Full-time",
           dmdRole: "Full-Stack Engineer · Part-time",
           jetRole: "Full-Stack Engineer (WordPress) · Full-time",
-          cookieDate: "June 2021 — Present",
+          cookieDate: "2022 — Present",
           cookieEmployment: " — Remote · Digital product studio serving EU NGOs, healthtech, and consumer brands",
-          cookieBullet1: "Owned architecture, estimates, delivery risk, and release decisions across 30+ launches and up to 4 parallel projects; 27 of 29 tracked milestones shipped within approved delivery hours.",
-          cookieBullet2: "Led 3–5 engineers and mentored 3 to independent feature ownership; review standards cut median pull-request turnaround from 2.0 to 0.9 business days.",
-          cookieBullet3: "Built PostgreSQL/Supabase data models and Nitro/Node.js payment endpoints with idempotency keys, transactions, and replay-safe webhooks.",
-          cookieBullet4: "Improved selected high-traffic pages from 3.8s to 2.1s LCP and raised Lighthouse performance scores from 62 to 90 through rendering, asset, and AWS S3/CloudFront delivery optimizations.",
-          cookieBullet5: "Shipped the freii product to web, iOS, and Android with 85% shared Vue/Nuxt code, halving cross-platform feature effort versus separate implementations.",
-          cookieBullet6: "Introduced AI-agent workflows for scoped implementation, parallel analysis, and automated verification while retaining mandatory human review and release accountability.",
-          upstaffDate: "December 2019 — October 2024",
-          upstaffEmployment: " — Primary contract, later part-time",
-          upstaffBullet1: "Expanded from Vue frontend ownership on an internal operations platform to cross-stack delivery of the public product with WordPress as its CMS.",
-          upstaffBullet2: "Built Chrome extensions and browser automation tools, and delivered backend features with Python and PostgreSQL.",
-          upstaffBullet3: "Owned performance, technical SEO, and reproducible Docker delivery across the product.",
+          cookieBullet1: "Led technical delivery across concurrent projects. Estimated project scope, defined technical architecture, and managed release risks and production support.",
+          cookieBullet2: "Coordinated implementation across the team, established code review practices, and made technical decisions about API and data design.",
+          cookieBullet4: "Optimized rendering, asset loading, and AWS S3/CloudFront delivery on high-traffic pages.",
+          upstaffDate: "2019 — 2022",
+          upstaffBullet1: "Started with the Vue frontend for an internal operations platform and took on full-stack work on the public product, which used WordPress for content management.",
+          upstaffBullet2: "Built Chrome extensions and browser automation tools and implemented backend features with Python and PostgreSQL.",
+          upstaffBullet3: "Improved page performance and technical SEO.",
+          upstaffBullet4: "Packaged the application in Docker containers for reproducible deployments.",
           upstaffProjectsLabel: "Upstaff products",
-          dmdDate: "November 2018 — October 2019",
+          dmdDate: "2018 — 2019",
           dmdCompany: "DMD Binary — Concurrent with JetBrain",
           dmdBullet1: "Delivered customer-facing Vue and PHP features across Raffall, SHS100, and partner client products.",
-          dmdProjectsLabel: "DMD Binary projects",
-          jetDate: "June 2017 — August 2019",
-          jetBullet1: "Delivered 10+ production websites and introduced Vue.js interfaces backed by WordPress REST APIs.",
-          jetProjectsLabel: "JetBrain projects",
-          casesTitle: "Selected Engineering Cases",
-          paymentsCaseTitle: "Donation Checkout & Backend Integration",
-          paymentsCaseScope: "25k/year · 8× campaign peaks",
-          paymentsCaseBullet1: "Challenge — multiple brands and providers needed accessible checkout and reliable transaction-status synchronization.",
-          paymentsCaseBullet2: "Architecture — separated Nuxt UI from Nitro/Node.js endpoints; used server validation, database transactions, and unique provider-event records.",
-          paymentsCaseBullet3: "Reliability — made webhooks idempotent and replay-safe, normalized provider states, and automated 20+ payment and failure scenarios.",
-          paymentsCaseBullet4: "Result — processed 25,000 annual donations for 6+ organizations and 8× campaign traffic spikes without duplicate state transitions; support incidents fell 38% within 12 months.",
-          crossPlatformCaseTitle: "Cross-Platform Consumer Product",
-          crossPlatformCaseBullet1: "Challenge — ship one consistent product across three platforms without three separate implementations.",
-          crossPlatformCaseBullet2: "Decision — chose Capacitor over separate native apps to reuse Vue/Nuxt domain logic, API access, state, and UI.",
-          crossPlatformCaseBullet3: "Trade-off — accepted an adapter boundary for native plugins, platform configuration, and store releases.",
-          crossPlatformCaseBullet4: "Result — 85% shared code serves all three platforms and halved cross-platform feature delivery effort, while retaining room for native exceptions.",
-          portfolioTitle: "Cookie Labs — Additional Client Launch Archive",
-          portfolioIntro: "ZÄPFLE Weg: React · MSF/UN Women: donations · VivaScope/MAVIG: healthtech · freii: cross-platform",
-          fundraisingProjectsLabel: "Fundraising platforms",
-          healthTechProjectsLabel: "Medical technology platforms",
-          platformProjectsLabel: "Corporate and professional-service websites",
-          editorialProjectsLabel: "Editorial, architecture, and destination platforms",
-          commerceProjectsLabel: "Online stores",
-          entertainmentProjectsLabel: "Interactive products and brand experiences",
+          jetDate: "2017 — 2019",
+          jetBullet1: "Built and launched client websites and introduced Vue interfaces backed by the WordPress REST API.",
           educationTitle: "Education",
           engineering: "Welding Engineering",
           academy: "Donbas State Engineering Academy",
-          engineeringDegree: "Engineering degree",
-          economics: "Specialist in Enterprise Economics",
-          economicsDegree: "Economics degree",
+          engineeringDegree: "Master’s degree",
+          economics: "Enterprise Economics",
+          economicsDegree: "Master’s degree",
+          architectureSkills: "Engineering & Architecture:",
+          architectureSkillsDetail: "System and API design, data modeling, performance optimization",
+          deliverySkills: "Product & Delivery:",
+          deliverySkillsDetail: "Requirements analysis, technical estimation, technical leadership, release management",
+          aiSkills: "AI-Assisted Engineering:",
+          aiSkillsDetail: "Task decomposition, parallel agent workflows, AI-assisted testing, engineer-led code review",
+          selectedFreiiDetail: "Built web and mobile features for freii, a media literacy program used in German schools, sharing Vue/Nuxt code across web, iOS, and Android with Capacitor.",
+          selectedFundraisingDetail: "Built donation checkouts and payment integrations. Used PostgreSQL transactions and idempotent webhooks to handle repeated provider events.",
+          selectedHealthDetail: "Worked on web projects for medical imaging and radiation protection companies.",
+          fundraisingProjectsLabel: "Fundraising & payments",
+          educationProjectsLabel: "Education",
+          healthTechProjectsLabel: "Medical technology",
+          experiencesProjectsLabel: "Interactive experiences & campaigns",
+          editorialProjectsLabel: "Publishing & architecture",
+          venuesProjectsLabel: "Visitor destinations",
+          commerceProjectsLabel: "Online stores",
+          businessProjectsLabel: "Corporate websites",
+          dmdProjectsLabel: "DMD Binary projects",
+          jetProjectsLabel: "JetBrain projects",
+          projectsTitle: "Projects",
         },
         uk: {
           title: "Костянтин Титаренко — Senior Full-Stack / Product Engineer",
-          pdfFilename: "Kostiantyn-Tytarenko-Senior-Full-Stack-Product-Engineer-UA",
-          description: "Костянтин Титаренко — Senior Full-Stack / Product Engineer зі спеціалізацією у Vue, Nuxt, React, Node.js та AI-агентних процесах.",
+          description: "Костянтин Титаренко — Senior Full-Stack / Product Engineer. Платіжні, медичні й кросплатформні продукти та розробка з AI-агентами.",
           controlsLabel: "Керування резюме",
-          resumeLabel: "Резюме Костянтина Титаренка",
           savePdf: "Зберегти PDF",
+          pdfFilename: "Kostiantyn-Tytarenko-Senior-Full-Stack-Product-Engineer-UA.pdf",
+          resumeLabel: "Резюме Костянтина Титаренка",
           name: "Костянтин Титаренко",
           role: "Senior Full-Stack / Product Engineer",
-          location: "Україна (EET/EEST) — віддалено · робочі години ЄС · B2B/контракт",
-          summaryTitle: "Про мене",
-          summary: "Senior Full-Stack Engineer із понад 9 роками досвіду в платіжних платформах, healthtech-системах і кросплатформних consumer-продуктах. Перетворюю нечіткі вимоги на надійне ПЗ та відповідаю за цикл від архітектури й оцінювання до релізу та довгострокової підтримки. Найглибша експертиза — TypeScript, Vue/Nuxt, Node.js і PostgreSQL; відкритий до Senior-ролей у продуктових командах із віддаленою роботою в години ЄС.",
-          skillsTitle: "Ключові навички",
+          location: "Україна (EET/EEST) · Віддалено · Робочі години ЄС · B2B / контракт",
+          summaryTitle: "Профіль",
+          summary: "Я senior full-stack і продуктовий інженер із понад 9 роками досвіду у фінансових, медичних, освітніх і споживчих продуктах. Відповідаю за розробку від вимог і проєктування системи до реалізації, тестування, розгортання й підтримки в продакшні. Працюю переважно з TypeScript, Vue/Nuxt, Node.js і PostgreSQL.",
+          summaryApproach: "AI-агенти є частиною моєї щоденної інженерної роботи. Я визначаю межі задач і критерії приймання, а агентів, зокрема Codex і Claude Code, залучаю до паралельної роботи над незалежними задачами, реалізації, тестування й рев’ю. Це прискорює розробку та допомагає виявляти пропущені сценарії. За архітектуру, якість коду й релізи відповідаю я.",
+          skillsTitle: "Навички",
           frontendSkills: "Frontend:",
           backendSkills: "Backend та дані:",
-          qualitySkills: "Інфраструктура та operations:",
+          qualitySkills: "Інфраструктура й експлуатація:",
           testingSkills: "Тестування:",
-          aiSkills: "AI-агентні процеси:",
           mobileSkills: "Mobile:",
           languages: "Мови:",
           languageList: "Англійська (B1 — робочі розмови, технічна документація та письмова async-комунікація), українська та російська (рідні)",
           experienceTitle: "Професійний досвід",
-          experienceContinuedTitle: "Професійний досвід — продовження",
           cookieRole: "Senior Full-Stack Engineer · повна зайнятість",
-          upstaffRole: "Full-Stack розробник · контракт / часткова зайнятість",
+          upstaffRole: "Full-Stack розробник · повна зайнятість",
           dmdRole: "Full-Stack розробник · часткова зайнятість",
           jetRole: "Full-Stack розробник (WordPress) · повна зайнятість",
-          cookieDate: "Червень 2021 — дотепер",
+          cookieDate: "2022 — дотепер",
           cookieEmployment: " — віддалено · Digital product studio для NGO, healthtech і consumer-брендів ЄС",
-          cookieBullet1: "Відповідав за архітектуру, оцінки, delivery-ризики та релізи в межах 30+ запусків і до 4 паралельних проєктів; 27 із 29 відстежених етапів виконано в межах погоджених годин.",
-          cookieBullet2: "Керував 3–5 інженерами й довів 3 розробників до самостійного володіння фічами; стандарти review скоротили медіанний час pull-request turnaround із 2,0 до 0,9 робочого дня.",
-          cookieBullet3: "Створював PostgreSQL/Supabase data models і Nitro/Node.js payment endpoints з idempotency keys, транзакціями та replay-safe webhooks.",
-          cookieBullet4: "Покращив LCP вибраних високонавантажених сторінок із 3,8 с до 2,1 с і Lighthouse performance із 62 до 90 завдяки оптимізації rendering, assets і доставки через AWS S3/CloudFront.",
-          cookieBullet5: "Випустив freii для web, iOS та Android із 85% спільного Vue/Nuxt коду, удвічі скоротивши витрати на кросплатформну функціональність проти окремих реалізацій.",
-          cookieBullet6: "Впровадив AI-агентні workflow для обмеженої реалізації, паралельного аналізу й автоматизованої перевірки, зберігши обов’язкове людське рев’ю та відповідальність за реліз.",
-          upstaffDate: "Грудень 2019 — жовтень 2024",
-          upstaffEmployment: " — основний контракт, згодом часткова зайнятість",
-          upstaffBullet1: "Розширив зону відповідальності від Vue frontend внутрішньої операційної платформи до cross-stack розробки публічного продукту з WordPress як CMS.",
-          upstaffBullet2: "Створював Chrome-розширення й інструменти браузерної автоматизації та реалізовував backend-функціональність на Python і PostgreSQL.",
-          upstaffBullet3: "Відповідав за продуктивність, технічне SEO та відтворювану доставку продукту в Docker.",
+          cookieBullet1: "Вів технічну роботу над кількома проєктами одночасно. Оцінював обсяг робіт, обирав архітектуру й відповідав за ризики релізів і підтримку в продакшні.",
+          cookieBullet2: "Координував реалізацію в команді, запровадив практики рев’ю коду та ухвалював рішення щодо проєктування API й даних.",
+          cookieBullet4: "Оптимізував рендеринг, завантаження ресурсів і доставку через AWS S3 та CloudFront на сторінках із високим трафіком.",
+          upstaffDate: "2019 — 2022",
+          upstaffBullet1: "Почав із фронтенду на Vue для внутрішньої операційної платформи, а згодом узявся за full-stack розробку публічного продукту, де контентом керували через WordPress.",
+          upstaffBullet2: "Створював розширення Chrome та інструменти браузерної автоматизації й розробляв серверні функції на Python і PostgreSQL.",
+          upstaffBullet3: "Покращував швидкодію сторінок і технічне SEO.",
+          upstaffBullet4: "Пакував застосунок у Docker-контейнери, щоб забезпечити відтворюване розгортання.",
           upstaffProjectsLabel: "Продукти Upstaff",
-          dmdDate: "Листопад 2018 — жовтень 2019",
+          dmdDate: "2018 — 2019",
           dmdCompany: "DMD Binary — паралельно з JetBrain",
           dmdBullet1: "Реалізував клієнтську функціональність на Vue та PHP для Raffall, SHS100 і продуктів партнерських команд.",
-          dmdProjectsLabel: "Проєкти DMD Binary",
-          jetDate: "Червень 2017 — серпень 2019",
-          jetBullet1: "Випустив понад 10 production-сайтів і впровадив Vue.js-інтерфейси на базі WordPress REST API.",
-          jetProjectsLabel: "Проєкти JetBrain",
-          casesTitle: "Вибрані інженерні кейси",
-          paymentsCaseTitle: "Donation checkout та backend-інтеграція",
-          paymentsCaseScope: "25 тис./рік · піки навантаження ×8",
-          paymentsCaseBullet1: "Задача — кільком брендам і провайдерам були потрібні доступний checkout та надійна синхронізація статусів.",
-          paymentsCaseBullet2: "Архітектура — відокремив Nuxt UI від Nitro/Node.js endpoints; застосував серверну валідацію, транзакції та унікальні записи подій провайдерів.",
-          paymentsCaseBullet3: "Надійність — зробив webhooks ідемпотентними та replay-safe, нормалізував статуси й автоматизував 20+ платіжних і failure-сценаріїв.",
-          paymentsCaseBullet4: "Результат — обробив 25 000 пожертв на рік для 6+ організацій і піки трафіку ×8 без дубльованих переходів статусу; звернення зменшилися на 38% за 12 місяців.",
-          crossPlatformCaseTitle: "Кросплатформний consumer-продукт",
-          crossPlatformCaseBullet1: "Задача — випустити один узгоджений продукт на трьох платформах без трьох окремих реалізацій.",
-          crossPlatformCaseBullet2: "Рішення — обрав Capacitor замість окремих native apps, щоб повторно використати Vue/Nuxt domain logic, API access, state та UI.",
-          crossPlatformCaseBullet3: "Компроміс — прийняв adapter boundary для native plugins, конфігурації платформ і store releases.",
-          crossPlatformCaseBullet4: "Результат — 85% спільного коду обслуговує всі три платформи й удвічі скоротило витрати на кросплатформну функціональність, зберігши можливість native-винятків.",
-          portfolioTitle: "Cookie Labs — архів додаткових клієнтських запусків",
-          portfolioIntro: "ZÄPFLE Weg: React · MSF/UN Women: donations · VivaScope/MAVIG: healthtech · freii: кросплатформний продукт",
-          fundraisingProjectsLabel: "Фандрейзингові платформи",
-          healthTechProjectsLabel: "Платформи медичних технологій",
-          platformProjectsLabel: "Корпоративні сайти та платформи професійних послуг",
-          editorialProjectsLabel: "Редакційні, архітектурні та туристичні платформи",
-          commerceProjectsLabel: "Онлайн-магазини",
-          entertainmentProjectsLabel: "Інтерактивні продукти та бренд-проєкти",
+          jetDate: "2017 — 2019",
+          jetBullet1: "Розробляв і запускав клієнтські сайти та впровадив інтерфейси на Vue з WordPress REST API.",
           educationTitle: "Освіта",
           engineering: "Технологія та устаткування зварювання",
           academy: "Донбаська державна машинобудівна академія",
-          engineeringDegree: "Диплом інженера",
-          economics: "Спеціаліст з економіки підприємства",
-          economicsDegree: "Диплом економіста",
+          engineeringDegree: "Ступінь магістра",
+          economics: "Економіка підприємства",
+          economicsDegree: "Ступінь магістра",
+          architectureSkills: "Інженерія та архітектура:",
+          architectureSkillsDetail: "Проєктування систем і API, моделювання даних, оптимізація швидкодії",
+          deliverySkills: "Продукт і розробка:",
+          deliverySkillsDetail: "Аналіз вимог, технічне оцінювання, технічне лідерство, керування релізами",
+          aiSkills: "Розробка з AI-агентами:",
+          aiSkillsDetail: "Декомпозиція задач, паралельна робота агентів, тестування за допомогою AI, рев’ю коду інженером",
+          selectedFreiiDetail: "Розробляв веб- і мобільні функції для freii, програми з медіаграмотності для шкіл Німеччини, використовуючи спільний код Vue/Nuxt для вебу, iOS та Android через Capacitor.",
+          selectedFundraisingDetail: "Розробляв форми для пожертв і платіжні інтеграції. Використовував транзакції PostgreSQL та ідемпотентні вебхуки для обробки повторних подій від провайдерів.",
+          selectedHealthDetail: "Працював над вебпроєктами для компаній у сферах медичної візуалізації та радіаційного захисту.",
+          fundraisingProjectsLabel: "Збір пожертв і платежі",
+          educationProjectsLabel: "Освіта",
+          healthTechProjectsLabel: "Медичні технології",
+          experiencesProjectsLabel: "Інтерактивні проєкти й кампанії",
+          editorialProjectsLabel: "Видання й архітектура",
+          venuesProjectsLabel: "Відпочинок і торгові центри",
+          commerceProjectsLabel: "Інтернет-магазини",
+          businessProjectsLabel: "Корпоративні сайти",
+          dmdProjectsLabel: "Проєкти DMD Binary",
+          jetProjectsLabel: "Проєкти JetBrain",
+          projectsTitle: "Проєкти",
         },
       };
-
-      const languageButtons = document.querySelectorAll("[data-language]");
-      const description = document.querySelector('meta[name="description"]');
-      const pdfDownload = document.querySelector("[data-pdf-download]");
-
-      function setLanguage(language, updateUrl = true) {
-        const selectedLanguage = translations[language] ? language : "en";
-        const copy = translations[selectedLanguage];
-
-        document.documentElement.lang = selectedLanguage;
-        document.title = copy.title;
-        description.content = copy.description;
-        pdfDownload.href = `${copy.pdfFilename}.pdf`;
-        pdfDownload.download = `${copy.pdfFilename}.pdf`;
-
-        document.querySelectorAll("[data-i18n]").forEach((element) => {
-          element.textContent = copy[element.dataset.i18n];
-        });
-
-        document.querySelectorAll("[data-i18n-aria-label]").forEach((element) => {
-          element.setAttribute("aria-label", copy[element.dataset.i18nAriaLabel]);
-        });
-
-        languageButtons.forEach((button) => {
-          button.setAttribute("aria-pressed", String(button.dataset.language === selectedLanguage));
-        });
-
-        localStorage.setItem("resume-language", selectedLanguage);
-
-        if (updateUrl) {
-          const url = new URL(window.location.href);
-          if (selectedLanguage === "uk") {
-            url.searchParams.set("lang", "uk");
-          } else {
-            url.searchParams.delete("lang");
-          }
-          window.history.replaceState({}, "", url);
-        }
-      }
-
-      languageButtons.forEach((button) => {
-        button.addEventListener("click", () => setLanguage(button.dataset.language));
-      });
-
-      const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
-      const savedLanguage = localStorage.getItem("resume-language");
-      setLanguage(requestedLanguage || savedLanguage || "en", false);
     </script>
   </body>
 </html>

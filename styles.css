@@ -117,7 +117,8 @@ ul {
   font-family: inherit;
 }
 
-.toolbar button {
+.toolbar button,
+.toolbar a {
   display: inline-block;
   border: 0;
   border-radius: 6px;
@@ -129,6 +130,14 @@ ul {
   font-size: 12px;
   font-weight: 500;
   line-height: normal;
+}
+
+.toolbar a {
+  text-decoration: none;
+}
+
+.toolbar a:hover {
+  background: #eef1f4;
 }
 
 .toolbar button[aria-pressed="true"] {
@@ -492,10 +501,23 @@ ul {
   }
 
   .page-header,
-  .job,
+  .job + .job,
+  .job__heading,
   .education-grid,
   .job__project-group {
     break-inside: avoid;
+  }
+
+  .job__heading {
+    break-after: avoid;
+  }
+
+  .job__project-groups {
+    display: block;
+  }
+
+  .job__project-group + .job__project-group {
+    margin-top: 1.5mm;
   }
 
   h2, h3, h4, h5 {

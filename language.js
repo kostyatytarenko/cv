@@ -1,5 +1,6 @@
 const languageButtons = document.querySelectorAll("[data-language]");
 const description = document.querySelector('meta[name="description"]');
+const pdfDownload = document.querySelector("[data-pdf-download]");
 
 function setLanguage(language, updateUrl = true) {
   const selectedLanguage = language === "uk" ? "uk" : "en";
@@ -8,6 +9,7 @@ function setLanguage(language, updateUrl = true) {
   document.documentElement.lang = selectedLanguage;
   document.title = copy.title;
   description.content = copy.description;
+  pdfDownload.href = copy.pdfFilename;
 
   document.querySelectorAll("[data-i18n]").forEach((element) => {
     element.textContent = copy[element.dataset.i18n];
