@@ -1,0 +1,508 @@
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 300 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-cyrillic-italic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: italic;
+  font-weight: 300 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-latin-italic.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 300 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-cyrillic-normal.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans';
+  font-style: normal;
+  font-weight: 300 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(fonts/ibm-plex-sans-latin-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  color-scheme: light;
+  --paper: #ffffff;
+  --canvas: #eef0f2;
+  --ink: #393939;
+  --muted: #676767;
+  --accent: #233f6d;
+  --rule: #2f4e7b;
+  --page-width: 210mm;
+  --page-padding-block: 13.5mm;
+  --page-padding-inline: 14.5mm;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--canvas);
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  color: var(--ink);
+  font-family: "IBM Plex Sans", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.52;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+ul {
+  margin-top: 0;
+}
+
+.toolbar {
+  position: sticky;
+  z-index: 10;
+  top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  max-width: calc(100% - 24px);
+  margin: 0 auto 18px;
+  padding: 6px;
+  border: 1px solid #d6dbe1;
+  border-radius: 10px;
+  background: rgb(255 255 255 / 94%);
+  box-shadow: 0 6px 20px rgb(20 32 48 / 10%);
+  font-family: inherit;
+}
+
+.toolbar button {
+  display: inline-block;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 11px;
+  background: transparent;
+  color: #4d5865;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.toolbar button[aria-pressed="true"] {
+  background: var(--accent);
+  color: #fff;
+}
+
+.page {
+  width: var(--page-width);
+  margin: 0 auto;
+  padding: var(--page-padding-block) var(--page-padding-inline);
+  background: var(--paper);
+  box-shadow: 0 12px 38px rgb(37 49 63 / 14%);
+}
+
+.page-header {
+  margin-bottom: 7.5mm;
+  text-align: center;
+}
+
+.page-header h1 {
+  margin-bottom: 1mm;
+  color: var(--accent);
+  font-size: 24pt;
+  font-weight: 500;
+  letter-spacing: 1.8px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.page-header__role {
+  margin-bottom: 1.3mm;
+  color: var(--muted);
+  font-size: 13pt;
+  font-weight: 300;
+  font-style: italic;
+  line-height: 1.2;
+}
+
+.page-header__contact,
+.page-header__location {
+  margin-bottom: 0;
+  color: #5d5d5d;
+  font-size: 9.2pt;
+}
+
+.page-header__contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0 7px;
+}
+
+.page-header__contact a + a::before {
+  margin-right: 7px;
+  color: #777;
+  content: "|";
+}
+
+.page-header__location {
+  margin-top: 0.6mm;
+  font-style: italic;
+}
+
+.section {
+  margin-top: 6.5mm;
+}
+
+.section:first-child {
+  margin-top: 0;
+}
+
+.section-title {
+  margin-bottom: 2.2mm;
+  padding-bottom: 1.05mm;
+  border-bottom: 1.2pt solid var(--rule);
+  color: var(--accent);
+  font-size: 12.2pt;
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.summary {
+  margin-bottom: 0;
+}
+
+.summary + .summary {
+  margin-top: 2.5mm;
+}
+
+.job__section {
+  margin-top: 4mm;
+}
+
+.job__section h4 {
+  margin-bottom: 2mm;
+  color: var(--accent);
+  font-size: 1em;
+  font-weight: 500;
+}
+
+.skills {
+  display: grid;
+  gap: 0.7mm;
+}
+
+.skills p {
+  margin-bottom: 0;
+}
+
+.skills strong {
+  font-weight: 500;
+}
+
+.job + .job {
+  margin-top: 3.9mm;
+}
+
+.job__heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6mm;
+  align-items: baseline;
+}
+
+.job h3,
+.education h3 {
+  margin-bottom: 0;
+  color: var(--accent);
+  font-size: 10.7pt;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.job__date {
+  margin-bottom: 0;
+  font-size: 9.5pt;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.job__company {
+  margin: 0.3mm 0 1.5mm;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.job__company a {
+  border-bottom: 0.5pt solid #a9b2bd;
+}
+
+.job ul {
+  margin-bottom: 0;
+  padding-left: 7mm;
+}
+
+.job li {
+  padding-left: 1.5mm;
+}
+
+.job li + li {
+  margin-top: 1.5mm;
+}
+
+.job li::marker {
+  color: var(--accent);
+  font-size: 0.75em;
+}
+
+.job__stack {
+  margin: 1.4mm 0 0;
+  color: var(--muted);
+  font-size: 9.2pt;
+  font-style: italic;
+}
+
+.job__projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1mm 3.5mm;
+  margin-top: 1.2mm;
+  font-size: 9.2pt;
+}
+
+.job__projects a {
+  border-bottom: 0.5pt solid #8997aa;
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.job__projects a::after {
+  display: inline-block;
+  margin-left: 0.2em;
+  content: "↗";
+  font-size: 0.75em;
+  line-height: 1;
+  vertical-align: 0.18em;
+}
+
+.job__project-groups {
+  display: grid;
+  gap: 1.5mm;
+  margin-top: 1.2mm;
+}
+
+.job__project-group {
+  min-width: 0;
+}
+
+.job__project-label {
+  margin: 0 0 0.4mm;
+  color: var(--ink);
+  font-size: 9.5pt;
+  font-weight: 500;
+}
+
+.job__project-group .job__projects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6mm 5mm;
+  margin-top: 0;
+}
+
+.job__project-group .job__projects a {
+  width: fit-content;
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9mm;
+}
+
+.education p {
+  margin: 0.6mm 0 0;
+}
+
+.education a {
+  border-bottom: 0.5pt solid #a9b2bd;
+}
+
+.education__meta {
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media screen and (max-width: 860px) {
+  body {
+    padding: 0;
+    font-size: 16px;
+  }
+
+  .toolbar {
+    top: 8px;
+    margin-bottom: 8px;
+  }
+
+  .page {
+    width: 100%;
+    padding: 38px clamp(22px, 6vw, 52px);
+    box-shadow: none;
+  }
+
+  .page-header {
+    margin-bottom: 36px;
+  }
+
+  .page-header h1 {
+    font-size: clamp(31px, 8vw, 44px);
+  }
+
+  .page-header__role {
+    font-size: 21px;
+  }
+
+  .page-header__contact,
+  .page-header__location {
+    font-size: 14px;
+  }
+
+  .section {
+    margin-top: 34px;
+  }
+
+  .section-title {
+    margin-bottom: 14px;
+    padding-bottom: 7px;
+    font-size: 19px;
+  }
+
+  .skills {
+    gap: 6px;
+  }
+
+  .job + .job {
+    margin-top: 28px;
+  }
+
+  .job__heading {
+    display: block;
+  }
+
+  .job h3,
+  .education h3 {
+    font-size: 17px;
+  }
+
+  .job__date {
+    margin-top: 4px;
+    font-size: 14px;
+  }
+
+  .job__company {
+    margin: 3px 0 9px;
+  }
+
+  .job__stack,
+  .job__projects,
+  .job__project-label {
+    font-size: 14px;
+  }
+
+  .education-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+.page-header__contact a[href] {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  html, body {
+    background: #fff;
+  }
+
+  body {
+    padding: 0;
+    font-size: 10pt;
+    line-height: 1.35;
+  }
+
+  .toolbar {
+    display: none;
+  }
+
+  .page {
+    width: auto;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  .page-header,
+  .job,
+  .education-grid,
+  .job__project-group {
+    break-inside: avoid;
+  }
+
+  h2, h3, h4, h5 {
+    break-after: avoid;
+  }
+
+  .section {
+    margin-top: 4mm;
+  }
+}
