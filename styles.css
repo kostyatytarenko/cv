@@ -259,7 +259,9 @@ ul {
 }
 
 .job + .job {
-  margin-top: 3.9mm;
+  margin-top: 1.9mm;
+  padding-top: 1.9mm;
+  border-top: 0.5pt solid #a9b2bd;
 }
 
 .job__heading {
@@ -439,7 +441,8 @@ ul {
   }
 
   .job + .job {
-    margin-top: 28px;
+    margin-top: 14px;
+    padding-top: 14px;
   }
 
   .job__heading {
