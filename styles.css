@@ -482,7 +482,7 @@ ul {
 
 @page {
   size: A4;
-  margin: 12mm;
+  margin: 10mm 12mm;
 }
 
 @media print {
@@ -492,8 +492,8 @@ ul {
 
   body {
     padding: 0;
-    font-size: 10pt;
-    line-height: 1.35;
+    font-size: 9.7pt;
+    line-height: 1.33;
   }
 
   .toolbar {
@@ -523,8 +523,26 @@ ul {
     display: block;
   }
 
+  .page-header {
+    margin-bottom: 5mm;
+  }
+
+  .job li + li {
+    margin-top: 0.7mm;
+  }
+
+  [aria-labelledby="projects-title"] .job__project-group {
+    display: grid;
+    grid-template-columns: 58mm minmax(0, 1fr);
+    align-items: baseline;
+  }
+
+  [aria-labelledby="projects-title"] .job__project-label {
+    margin-bottom: 0;
+  }
+
   .job__project-group + .job__project-group {
-    margin-top: 1.5mm;
+    margin-top: 1mm;
   }
 
   h2, h3, h4, h5 {
