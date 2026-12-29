@@ -206,6 +206,32 @@ ul {
   font-style: italic;
 }
 
+.page-header__portfolio {
+  display: inline-block;
+  margin-top: 3mm;
+  padding: 1.7mm 5mm;
+  border-radius: 1.6mm;
+  background: var(--accent);
+  color: #fff;
+  font-size: 10.5pt;
+  font-weight: 500;
+  line-height: 1.2;
+  /* Browsers drop backgrounds in print unless asked to keep them. */
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page-header__portfolio::after {
+  margin-left: 0.4em;
+  content: "↗";
+  font-size: 0.8em;
+}
+
+.page-header__portfolio:hover {
+  background: #16294a;
+  color: #fff;
+}
+
 .section {
   margin-top: 6.5mm;
 }
