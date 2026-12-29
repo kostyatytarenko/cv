@@ -19,6 +19,10 @@ function setLanguage(language, updateUrl = true) {
     element.setAttribute("aria-label", copy[element.dataset.i18nAriaLabel]);
   });
 
+  document.querySelectorAll("[data-portfolio-link]").forEach((link) => {
+    link.search = selectedLanguage === "uk" ? "?lang=uk" : "";
+  });
+
   languageButtons.forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.language === selectedLanguage));
   });

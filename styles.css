@@ -362,17 +362,6 @@ ul {
   font-weight: 500;
 }
 
-.job__project-group .job__projects {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6mm 5mm;
-  margin-top: 0;
-}
-
-.job__project-group .job__projects a {
-  width: fit-content;
-}
-
 .education-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -482,7 +471,7 @@ ul {
 
 @page {
   size: A4;
-  margin: 10mm 12mm;
+  margin: 12mm;
 }
 
 @media print {
@@ -492,8 +481,8 @@ ul {
 
   body {
     padding: 0;
-    font-size: 9.7pt;
-    line-height: 1.33;
+    font-size: 10pt;
+    line-height: 1.35;
   }
 
   .toolbar {
@@ -511,7 +500,7 @@ ul {
   .job + .job,
   .job__heading,
   .education-grid,
-  .job__project-group {
+  .job li {
     break-inside: avoid;
   }
 
@@ -528,17 +517,7 @@ ul {
   }
 
   .job li + li {
-    margin-top: 0.7mm;
-  }
-
-  [aria-labelledby="projects-title"] .job__project-group {
-    display: grid;
-    grid-template-columns: 58mm minmax(0, 1fr);
-    align-items: baseline;
-  }
-
-  [aria-labelledby="projects-title"] .job__project-label {
-    margin-bottom: 0;
+    margin-top: 1mm;
   }
 
   .job__project-group + .job__project-group {

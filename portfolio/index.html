@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio — Kostiantyn Tytarenko</title>
+    <meta name="description" content="Websites, shops, apps, and services by Kostiantyn Tytarenko, Full-Stack / Product Engineer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Portfolio — Kostiantyn Tytarenko" />
+    <meta property="og:description" content="Websites, shops, apps, and services by Kostiantyn Tytarenko, Full-Stack / Product Engineer." />
+    <meta property="og:url" content="https://kostyatytarenko.github.io/cv/portfolio/" />
+    <meta property="og:image" content="https://kostyatytarenko.github.io/cv/portfolio/images/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="../fonts/ibm-plex-sans-latin-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="stylesheet" href="portfolio.css" />
+    <script src="projects.js" defer></script>
+    <script src="portfolio.js" defer></script>
+  </head>
+  <body>
+    <header class="bar">
+      <a class="bar__name" href="../" data-cv-link data-i18n="name">Kostiantyn Tytarenko</a>
+      <nav class="bar__nav" aria-label="Page controls" data-i18n-aria-label="controls">
+        <a href="../" data-cv-link data-i18n="resume">Resume</a>
+        <button type="button" data-language="en" aria-pressed="true" lang="en">EN</button>
+        <button type="button" data-language="uk" aria-pressed="false" lang="uk">UA</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hero__title"><span class="line"><span data-i18n="heroLine1">Websites, shops, apps,</span></span> <span class="line"><span data-i18n="heroLine2">and services I’ve</span></span> <span class="line"><span data-i18n="heroLine3">worked on since 2017</span></span></h1>
+        <p class="hero__intro" data-i18n="intro">I’m a full-stack engineer. Some of these projects I helped build from the database up, others are mostly interface work. The four below show the range.</p>
+        <div class="drift" aria-hidden="true">
+          <div class="drift__row" data-drift="-1"></div>
+          <div class="drift__row" data-drift="1"></div>
+        </div>
+      </section>
+
+      <section class="stack" aria-label="Selected projects" data-i18n-aria-label="selected">
+        <article class="feature feature--payments">
+          <div class="feature__text">
+            <h2 data-i18n="paymentsTitle">Donation checkouts</h2>
+            <p data-i18n="paymentsText">Nuxt checkouts with the payment logic in Nitro/Node.js endpoints. Repeated webhooks are processed once, and statuses from different providers map to one set of states in PostgreSQL.</p>
+            <p class="feature__tech">Nuxt · Nitro · Node.js · PostgreSQL · WordPress REST API</p>
+            <p class="feature__links">
+              <a href="https://www.cbm.de/geschenkspende/" target="_blank" rel="noreferrer">CBM</a>
+              <a href="https://hilfsgut.aerzte-ohne-grenzen.at/" target="_blank" rel="noreferrer">Doctors Without Borders</a>
+              <a href="https://unwomen.de/" target="_blank" rel="noreferrer">UN Women</a>
+            </p>
+          </div>
+          <div class="feature__media feature__media--pair">
+            <img loading="lazy" src="images/msf.webp" srcset="images/msf-960.webp 960w, images/msf.webp 1920w" sizes="(max-width: 860px) 88vw, 50vw" width="1920" height="1200" alt="" />
+            <img loading="lazy" src="images/cbm.webp" srcset="images/cbm-960.webp 960w, images/cbm.webp 1920w" sizes="(max-width: 860px) 88vw, 50vw" width="1920" height="1200" alt="" />
+          </div>
+        </article>
+
+        <article class="feature feature--freii">
+          <div class="feature__text">
+            <h2>freii</h2>
+            <p data-i18n="freiiText">A media literacy program used in German schools. Web, iOS, and Android share Vue/Nuxt code for business logic, API access, state, and UI. Native plugins sit behind Capacitor adapters.</p>
+            <p class="feature__tech">Vue · Nuxt · Capacitor · iOS · Android</p>
+            <p class="feature__links">
+              <a href="https://freii.de/" target="_blank" rel="noreferrer">freii.de</a>
+              <a href="https://apps.apple.com/us/app/freii/id6758774473" target="_blank" rel="noreferrer">App Store</a>
+              <a href="https://play.google.com/store/apps/details?id=de.freii.app&amp;hl=en" target="_blank" rel="noreferrer">Google Play</a>
+            </p>
+          </div>
+          <div class="feature__media feature__media--phone">
+            <img loading="lazy" src="images/freii.webp" srcset="images/freii-960.webp 960w, images/freii.webp 1920w" sizes="(max-width: 860px) 88vw, 50vw" width="1920" height="1200" alt="" />
+            <img src="images/freii-m.webp" width="780" height="1688" alt="" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="feature feature--zaepfle">
+          <div class="feature__text">
+            <h2>ZÄPFLE Weg</h2>
+            <p data-i18n="zaepfleText">An interactive brewery tour for Rothaus. Visitors play it on their phones, so open it on yours.</p>
+            <p class="feature__tech">React</p>
+            <p class="feature__links">
+              <a href="https://zaepfleweg.rothaus.de/" target="_blank" rel="noreferrer">zaepfleweg.rothaus.de</a>
+            </p>
+          </div>
+          <div class="feature__media feature__media--phones">
+            <img src="images/zaepfle-m1.webp" width="780" height="1688" alt="" loading="lazy" />
+            <img src="images/zaepfle-m2.webp" width="780" height="1688" alt="" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="feature feature--upstaff">
+          <div class="feature__text">
+            <h2>Upstaff</h2>
+            <p data-i18n="upstaffText">I started on the Vue frontend of the internal operations platform, then moved to the public product. I also built backend features in Python and PostgreSQL, Chrome extensions, and browser automation tools.</p>
+            <p class="feature__tech">Vue · WordPress · PHP · Python · PostgreSQL · Docker</p>
+            <p class="feature__links">
+              <a href="https://upstaff.com/" target="_blank" rel="noreferrer">upstaff.com</a>
+              <a href="https://upstaff.com/tools" target="_blank" rel="noreferrer">Upstaff Tools</a>
+            </p>
+          </div>
+          <div class="feature__media">
+            <img loading="lazy" src="images/upstaff.webp" srcset="images/upstaff-960.webp 960w, images/upstaff.webp 1920w" sizes="(max-width: 860px) 88vw, 50vw" width="1920" height="1200" alt="" />
+          </div>
+        </article>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 id="gallery-title" data-i18n="allProjects">All projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" data-i18n-aria-label="filter"></div>
+        <ul class="grid"></ul>
+        <p class="gallery__note" data-i18n="note">Screenshots are from December 2026. Some sites have changed since I worked on them.</p>
+        <noscript><p>The project gallery needs JavaScript. My <a href="../">resume</a> works without it.</p></noscript>
+      </section>
+    </main>
+
+    <footer class="contact">
+      <p class="contact__title" data-i18n="contactTitle">Write to me</p>
+      <a class="contact__mail" href="mailto:kos.tytarenko@gmail.com">kos.tytarenko@gmail.com</a>
+      <p class="contact__links">
+        <a href="https://linkedin.com/in/kostiantyn-tytarenko-747028414">LinkedIn</a>
+        <a href="https://github.com/kostyatytarenko">GitHub</a>
+        <a href="../" data-cv-link data-i18n="resume">Resume</a>
+      </p>
+    </footer>
+  </body>
+</html>
