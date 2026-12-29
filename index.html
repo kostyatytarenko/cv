@@ -27,7 +27,7 @@
         }
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=5" />
+    <link rel="stylesheet" href="styles.css?v=7" />
     <script src="language.js?v=2" defer onerror="document.documentElement.classList.remove('pending-translation')"></script>
   </head>
   <body>
@@ -54,7 +54,7 @@
         <section class="section" aria-labelledby="summary-title">
           <h2 class="section-title" id="summary-title" data-i18n="summaryTitle">Profile</h2>
           <p class="summary" data-i18n="summary">I’m a full-stack engineer with 9+ years of experience. I build both the interface people use and the API, database, and integrations behind it, mostly with TypeScript, Vue/React, Node.js, and PostgreSQL. On the backend, I’ve worked on payments, authentication, webhooks, and CMS integrations. I take projects from requirements and estimates through release and production support.</p>
-          <p class="summary" data-i18n="summaryApproach">I work with an AI agent every day and require automated tests for anything new or changed. Architecture, code quality, and releases remain my responsibility.</p>
+          <p class="summary" data-i18n="summaryApproach">I integrated Mistral AI into StoryCore, The Cookie Labs’ own CMS. I also build with AI coding agents, Claude Code and Codex, every day and require automated tests for anything new or changed. Architecture, code quality, and releases remain my responsibility.</p>
         </section>
 
         <section class="section" aria-labelledby="skills-title">
@@ -63,10 +63,10 @@
             <p><strong data-i18n="backendSkills">Backend:</strong> Node.js, Express, Nitro, NestJS, Fastify, Python, PHP, API design, REST, OAuth/JWT</p>
             <p><strong data-i18n="dataSkills">Data &amp; Integrations:</strong> PostgreSQL, Supabase, data modeling, payment providers, webhooks, headless WordPress</p>
             <p><strong data-i18n="frontendSkills">Frontend:</strong> TypeScript, JavaScript, Vue, Nuxt, React, Next.js, accessibility, Web Vitals</p>
+            <p><strong data-i18n="aiSkills">AI &amp; Agents:</strong> <span data-i18n="aiSkillsDetail">Mistral AI integration, Claude Code, Codex, Claude and GPT models, project rules and documentation for agents, spec-driven implementation, parallel agents, AI-assisted testing, engineer-led code review</span></p>
             <p><strong data-i18n="qualitySkills">Infrastructure &amp; Operations:</strong> Docker, AWS S3/CloudFront, Supabase Cloud, GitHub Actions CI/CD, Sentry, structured logging, health checks</p>
             <p><strong data-i18n="testingSkills">Testing:</strong> Vitest, Jest, Playwright, unit and end-to-end testing, release verification</p>
             <p><strong data-i18n="mobileSkills">Mobile:</strong> Capacitor, shared web/iOS/Android product architecture, store releases</p>
-            <p><strong data-i18n="aiSkills">AI-Assisted Engineering:</strong> <span data-i18n="aiSkillsDetail">Writing project rules and documentation for agents and refining them as work progresses, task decomposition, AI-assisted testing, engineer-led code review</span></p>
             <p><strong data-i18n="languages">Languages:</strong> <span data-i18n="languageList">English (B1 — routine work conversations, technical documentation, and async written communication), Ukrainian and Russian (native)</span></p>
           </div>
         </section>
@@ -89,11 +89,15 @@
                 <li data-i18n="cookieBullet3">Designed PostgreSQL and Supabase data models and built Node.js/Nitro services for authentication, payments, webhooks, and headless WordPress.</li>
                 <li data-i18n="cookieBullet4">Sped up high-traffic pages by optimizing rendering, asset loading, and delivery through AWS S3/CloudFront.</li>
               </ul>
-              <p class="job__stack">Vue · Nuxt · React · Nitro · TypeScript · Node.js · PostgreSQL · Supabase · Docker</p>
+              <p class="job__stack">Vue · Nuxt · React · Nitro · TypeScript · Node.js · PostgreSQL · Supabase · Docker · Mistral AI</p>
 
               <section class="job__section" aria-labelledby="cases-title">
                 <h4 id="cases-title" data-i18n="casesTitle">Selected work</h4>
                 <div class="job__project-groups">
+                  <section class="job__project-group" aria-labelledby="storycore-case">
+                    <h5 class="job__project-label" id="storycore-case" data-i18n="storycoreCaseTitle">StoryCore, the studio’s own CMS</h5>
+                    <p class="summary" data-i18n="storycoreCaseDetail">Took part in developing StoryCore, The Cookie Labs’ in-house CMS. Integrated Mistral AI into it to power chats and guides that help users learn.</p>
+                  </section>
                   <section class="job__project-group" aria-labelledby="payments-case">
                     <h5 class="job__project-label" id="payments-case" data-i18n="paymentsCaseTitle">Donation checkout and payment backend</h5>
                     <ul>
@@ -101,6 +105,10 @@
                       <li data-i18n="paymentsCaseBullet2">Providers can send the same webhook more than once, so each event is stored under a unique ID and processed only once. Idempotency keys protect payment requests from duplicates in the same way.</li>
                       <li data-i18n="paymentsCaseBullet3">Every provider names payment statuses differently. I mapped them to one set of states and covered both successful payments and failures with automated tests.</li>
                     </ul>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="ai-case">
+                    <h5 class="job__project-label" id="ai-case" data-i18n="aiCaseTitle">Development workflow with AI agents</h5>
+                    <p class="summary" data-i18n="aiCaseDetail">Set up how AI agents are used in development: I write and refine rules and documentation for each project, split work into tasks with a clear scope and acceptance criteria, and run independent tasks in parallel. Changes must pass automated tests and an engineer’s review before release.</p>
                   </section>
                   <section class="job__project-group" aria-labelledby="production-case">
                     <h5 class="job__project-label" id="production-case" data-i18n="productionCaseTitle">Services in production</h5>
@@ -207,7 +215,7 @@
           location: "Ukraine (EET/EEST) · Remote · EU working hours · B2B / Contract",
           summaryTitle: "Profile",
           summary: "I’m a full-stack engineer with 9+ years of experience. I build both the interface people use and the API, database, and integrations behind it, mostly with TypeScript, Vue/React, Node.js, and PostgreSQL. On the backend, I’ve worked on payments, authentication, webhooks, and CMS integrations. I take projects from requirements and estimates through release and production support.",
-          summaryApproach: "I work with an AI agent every day and require automated tests for anything new or changed. Architecture, code quality, and releases remain my responsibility.",
+          summaryApproach: "I integrated Mistral AI into StoryCore, The Cookie Labs’ own CMS. I also build with AI coding agents, Claude Code and Codex, every day and require automated tests for anything new or changed. Architecture, code quality, and releases remain my responsibility.",
           skillsTitle: "Skills",
           frontendSkills: "Frontend:",
           backendSkills: "Backend:",
@@ -242,11 +250,13 @@
           engineeringDegree: "Master’s degree",
           economics: "Enterprise Economics",
           economicsDegree: "Master’s degree",
-          aiSkills: "AI-Assisted Engineering:",
-          aiSkillsDetail: "Writing project rules and documentation for agents and refining them as work progresses, task decomposition, AI-assisted testing, engineer-led code review",
+          aiSkills: "AI & Agents:",
+          aiSkillsDetail: "Mistral AI integration, Claude Code, Codex, Claude and GPT models, project rules and documentation for agents, spec-driven implementation, parallel agents, AI-assisted testing, engineer-led code review",
           selectedFreiiDetail: "Built web and mobile features for freii, a media literacy program used in German schools. All three platforms share Vue/Nuxt code for business logic, API access, state, and UI, while native plugins and platform settings sit behind Capacitor adapters.",
           cookieBullet3: "Designed PostgreSQL and Supabase data models and built Node.js/Nitro services for authentication, payments, webhooks, and headless WordPress.",
           casesTitle: "Selected work",
+          storycoreCaseTitle: "StoryCore, the studio’s own CMS",
+          storycoreCaseDetail: "Took part in developing StoryCore, The Cookie Labs’ in-house CMS. Integrated Mistral AI into it to power chats and guides that help users learn.",
           paymentsCaseTitle: "Donation checkout and payment backend",
           paymentsCaseBullet1: "Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions.",
           paymentsCaseBullet2: "Providers can send the same webhook more than once, so each event is stored under a unique ID and processed only once. Idempotency keys protect payment requests from duplicates in the same way.",
@@ -257,6 +267,8 @@
           dmdBullet2: "Built SHS100 on WordPress with a custom theme and ACF, and worked on Vue frontends for partner companies’ clients.",
           jetBullet2: "Introduced Vue interfaces that work with WordPress through its REST API.",
           dataSkills: "Data & Integrations:",
+          aiCaseTitle: "Development workflow with AI agents",
+          aiCaseDetail: "Set up how AI agents are used in development: I write and refine rules and documentation for each project, split work into tasks with a clear scope and acceptance criteria, and run independent tasks in parallel. Changes must pass automated tests and an engineer’s review before release.",
           productionCaseTitle: "Services in production",
           productionCaseDetail: "Packaged services in Docker, delivered them through GitHub Actions, and used Sentry, structured logging, and health checks to find problems. After launch, I investigated incidents, updated dependencies, and adapted integrations when providers changed their APIs.",
           zaepfleCaseTitle: "ZÄPFLE Weg, a mobile brewery tour in React",
@@ -279,7 +291,7 @@
           location: "Україна (EET/EEST) · Віддалено · Робочі години ЄС · B2B / контракт",
           summaryTitle: "Профіль",
           summary: "Я full-stack інженер із понад 9 роками досвіду. Роблю і інтерфейс, яким користуються люди, і API, базу даних та інтеграції за ним. Працюю переважно з TypeScript, Vue/React, Node.js і PostgreSQL. На бекенді займався платежами, авторизацією, вебхуками та інтеграціями з CMS. Веду проєкти від вимог і оцінки до релізу й підтримки в продакшні.",
-          summaryApproach: "Щодня працюю з AI-агентом і вимагаю автоматизованих тестів для всього нового чи зміненого. За архітектуру, якість коду й релізи відповідаю я.",
+          summaryApproach: "Інтегрував Mistral AI у StoryCore, власну CMS The Cookie Labs. Щодня працюю з агентами Claude Code і Codex, а все нове й змінене покриваю автотестами. За архітектуру, якість коду й релізи відповідаю я.",
           skillsTitle: "Навички",
           frontendSkills: "Frontend:",
           backendSkills: "Backend:",
@@ -314,11 +326,13 @@
           engineeringDegree: "Ступінь магістра",
           economics: "Економіка підприємства",
           economicsDegree: "Ступінь магістра",
-          aiSkills: "Розробка з AI-агентами:",
-          aiSkillsDetail: "Створення проєктних правил і документації для агентів та їх коригування в процесі роботи, декомпозиція задач, тестування за допомогою AI, рев’ю коду інженером",
+          aiSkills: "AI та агенти:",
+          aiSkillsDetail: "інтеграція Mistral AI, Claude Code, Codex, моделі Claude і GPT, проєктні правила й документація для агентів, розробка за специфікацією, паралельна робота агентів, тестування з AI, рев’ю коду інженером",
           selectedFreiiDetail: "Розробляв веб- і мобільні функції для freii, програми з медіаграмотності для шкіл Німеччини. Усі три платформи мають спільний код на Vue/Nuxt: бізнес-логіку, роботу з API, стан та UI. Нативні плагіни й налаштування платформ винесені за адаптери Capacitor.",
           cookieBullet3: "Проєктував моделі даних у PostgreSQL і Supabase та розробляв сервіси на Node.js/Nitro для авторизації, платежів, вебхуків і headless WordPress.",
           casesTitle: "Вибрані кейси",
+          storycoreCaseTitle: "StoryCore, власна CMS студії",
+          storycoreCaseDetail: "Брав участь у розробці StoryCore, власної CMS The Cookie Labs. Інтегрував у неї Mistral AI для чатів і гайдів, які допомагають навчати користувачів.",
           paymentsCaseTitle: "Форма пожертв і платіжний бекенд",
           paymentsCaseBullet1: "Відокремив форму оплати на Nuxt від платіжної логіки, яка працює в ендпоінтах Nitro/Node.js із серверною валідацією та транзакціями PostgreSQL.",
           paymentsCaseBullet2: "Провайдери можуть надсилати той самий вебхук кілька разів, тому кожна подія має унікальний ID й обробляється лише один раз. Від повторних платіжних запитів захищають ключі ідемпотентності.",
@@ -329,6 +343,8 @@
           dmdBullet2: "Зробив SHS100 на WordPress із власною темою та ACF, а також працював над Vue-фронтендом для клієнтів партнерських компаній.",
           jetBullet2: "Впровадив інтерфейси на Vue, які працюють із WordPress через REST API.",
           dataSkills: "Дані та інтеграції:",
+          aiCaseTitle: "Процес розробки з AI-агентами",
+          aiCaseDetail: "Налагодив роботу AI-агентів у розробці: пишу й уточнюю правила та документацію для кожного проєкту, ділю роботу на задачі з чіткими межами й критеріями приймання, а незалежні задачі запускаю паралельно. Перед релізом зміни мають пройти автоматизовані тести й рев’ю інженера.",
           productionCaseTitle: "Сервіси в продакшні",
           productionCaseDetail: "Пакував сервіси в Docker і доставляв через GitHub Actions, а проблеми відстежував через Sentry, структуровані логи й health checks. Після запуску розбирав інциденти, оновлював залежності й адаптував інтеграції, коли провайдери змінювали свої API.",
           zaepfleCaseTitle: "ZÄPFLE Weg, мобільний тур броварнею на React",
