@@ -348,6 +348,13 @@ ul {
   font-style: italic;
 }
 
+.project-link {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
 .job__projects {
   display: flex;
   flex-wrap: wrap;
