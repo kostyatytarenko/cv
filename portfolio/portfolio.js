@@ -1,7 +1,7 @@
 const copy = {
   en: {
     title: "Portfolio — Kostiantyn Tytarenko",
-    description: "Websites, shops, apps, and services by Kostiantyn Tytarenko, Full-Stack / Product Engineer.",
+    description: "Websites, shops, apps, and services by Kostiantyn Tytarenko, Senior Full-Stack Engineer.",
     name: "Kostiantyn Tytarenko",
     controls: "Page controls",
     resume: "Resume",
@@ -24,7 +24,7 @@ const copy = {
   },
   uk: {
     title: "Портфоліо — Костянтин Титаренко",
-    description: "Сайти, магазини, застосунки й сервіси. Костянтин Титаренко, Full-Stack / Product Engineer.",
+    description: "Сайти, магазини, застосунки й сервіси. Костянтин Титаренко, Senior Full-Stack Engineer.",
     name: "Костянтин Титаренко",
     controls: "Керування сторінкою",
     resume: "Резюме",
