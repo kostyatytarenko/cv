@@ -1,6 +1,7 @@
 // Every project shown in the gallery. Screenshots live in images/ as
 // <id>.webp (1920 px wide) and <id>-960.webp.
 const categories = [
+  { id: "personal", en: "Personal projects", uk: "Власні проєкти" },
   { id: "fundraising", en: "Fundraising", uk: "Збір пожертв" },
   { id: "product", en: "Products & platforms", uk: "Продукти й платформи" },
   { id: "interactive", en: "Interactive", uk: "Інтерактив" },
@@ -10,6 +11,7 @@ const categories = [
 ];
 
 const employers = {
+  personal: { en: "Personal project", uk: "Власний проєкт" },
   cookie: { name: "The Cookie Labs", years: "2022 — ", current: true },
   upstaff: { name: "Upstaff", years: "2019 — 2022" },
   dmd: { name: "DMD Binary", years: "2018 — 2019" },
@@ -17,6 +19,11 @@ const employers = {
 };
 
 const projects = [
+  { id: "antinode", name: "Antinode", url: "https://antinode-architectural-acoustics.vercel.app/", category: "personal", employer: "personal", en: "Demo website of a fictional acoustics studio", uk: "Демосайт вигаданої студії акустики" },
+  { id: "upstaff-concept", name: "Upstaff Reloaded", url: "https://upstaff-reloaded.vercel.app/", category: "personal", employer: "personal", en: "Redesign concept for the hiring platform", uk: "Концепт редизайну платформи для найму" },
+  { id: "kharkiv", name: "Kharkiv", url: "https://kharkiv-present.vercel.app/", category: "personal", employer: "personal", en: "3D story of the city, built from 92,709 blocks", uk: "3D-історія міста з 92 709 блоків" },
+  { id: "kernel-concept", name: "Kernel Redesign", url: "https://kernel-ten-lake.vercel.app/", category: "personal", employer: "personal", en: "Unofficial redesign concept for the agricultural company", uk: "Неофіційний концепт редизайну агрокомпанії" },
+  { id: "shs100-concept", name: "SHS100 Redesign", url: "https://shs100.vercel.app/", category: "personal", employer: "personal", en: "Redesign concept for the herbal supplements store", uk: "Концепт редизайну магазину трав’яних добавок" },
   { id: "cbm", name: "CBM", url: "https://www.cbm.de/geschenkspende/", category: "fundraising", employer: "cookie", en: "Gift donation shop", uk: "Магазин подарункових пожертв" },
   { id: "freii", name: "freii", url: "https://freii.de/", category: "product", employer: "cookie", en: "Media literacy program for web, iOS, and Android", uk: "Програма з медіаграмотності для вебу, iOS та Android" },
   { id: "zaepfle", name: "ZÄPFLE Weg", url: "https://zaepfleweg.rothaus.de/", category: "interactive", employer: "cookie", en: "Interactive brewery tour for smartphones", uk: "Інтерактивний тур броварнею для смартфонів" },
@@ -50,7 +57,7 @@ const projects = [
   { id: "emp", name: "EMP Assets", url: "https://www.emp-assets.com/", category: "business", employer: "cookie", en: "Aviation investment company", uk: "Компанія з авіаційних інвестицій" },
   { id: "schmid", name: "Barbara Schmid", url: "https://bschmid-personalberatung.de/", category: "business", employer: "cookie", en: "Executive search and coaching", uk: "Підбір керівників і коучинг" },
   { id: "avere", name: "Avere Commodities", url: "https://averecommodities.com/", category: "business", employer: "jet", en: "Commodity trading company", uk: "Компанія з торгівлі сировиною" },
-  // Ukrainian projects go last.
+  // Ukrainian client projects go last.
   { id: "pfu", name: "Pension Fund of Ukraine", url: "https://portal.pfu.gov.ua/", category: "product", employer: "jet", en: "Portal of online public services", uk: "Портал електронних послуг Пенсійного фонду" },
   { id: "costua", name: "Cost UA", url: "https://cost.ua/calculator/", category: "product", employer: "jet", en: "Calculator that shows where taxes go", uk: "Калькулятор, що показує, куди йдуть податки" },
   { id: "kernel", name: "Kernel", url: "https://www.kernel.ua/", category: "business", employer: "jet", en: "Agricultural company", uk: "Агропромислова компанія" },

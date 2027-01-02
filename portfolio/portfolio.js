@@ -19,7 +19,7 @@ const copy = {
     filter: "Filter projects",
     all: "All",
     present: "present",
-    note: "Screenshots are from December 2026. Some sites have changed since I worked on them.",
+    note: "Screenshots are from December 2026 and January 2027. Some sites have changed since I worked on them.",
     contactTitle: "Write to me",
   },
   uk: {
@@ -42,7 +42,7 @@ const copy = {
     filter: "Фільтр проєктів",
     all: "Усі",
     present: "дотепер",
-    note: "Скриншоти зроблено в грудні 2026 року. Деякі сайти змінилися відтоді, як я над ними працював.",
+    note: "Скриншоти зроблено в грудні 2026 та січні 2027 року. Деякі сайти змінилися відтоді, як я над ними працював.",
     contactTitle: "Напишіть мені",
   },
 };
@@ -163,7 +163,9 @@ function setLanguage(next, updateUrl = true) {
   });
   for (const { project, description, meta } of cards) {
     const employer = employers[project.employer];
-    meta.textContent = `${employer.name}, ${employer.years}${employer.current ? text.present : ""}`;
+    meta.textContent = employer.years
+      ? `${employer.name}, ${employer.years}${employer.current ? text.present : ""}`
+      : employer[language];
     description.textContent = project[language];
   }
   for (const { category, label } of filterButtons) label.textContent = category[language] ?? text.all;
