@@ -63,7 +63,7 @@
             <p><strong data-i18n="backendSkills">Backend:</strong> Node.js, Express, Nitro, NestJS, Fastify, Python, PHP, API design, REST, OAuth/JWT</p>
             <p><strong data-i18n="dataSkills">Data &amp; Integrations:</strong> PostgreSQL, Supabase, data modeling, payment providers, webhooks, headless WordPress</p>
             <p><strong data-i18n="frontendSkills">Frontend:</strong> TypeScript, JavaScript, Vue, Nuxt, React, Next.js, accessibility, Web Vitals</p>
-            <p><strong data-i18n="aiSkills">AI Tools:</strong> <span data-i18n="aiSkillsDetail">Claude Code, Codex, MCP servers, Claude and GPT models, Mistral AI integration</span></p>
+            <p><strong data-i18n="aiSkills">AI Tools:</strong> <span data-i18n="aiSkillsDetail">Claude Code, Codex, MCP servers, Claude and GPT models, LLM integration (Mistral AI)</span></p>
             <p><strong data-i18n="aiWorkflowSkills">AI Workflow:</strong> <span data-i18n="aiWorkflowSkillsDetail">agent rules and documentation (CLAUDE.md, AGENTS.md), spec-driven development, parallel agents, legacy refactoring, AI-assisted testing, engineer-led code review</span></p>
             <p><strong data-i18n="qualitySkills">Infrastructure &amp; Operations:</strong> Docker, Supabase Cloud, GitHub Actions CI/CD, Sentry, structured logging, health checks, AWS S3/CloudFront (personal projects)</p>
             <p><strong data-i18n="testingSkills">Testing:</strong> Vitest, Jest, Playwright, unit and end-to-end testing, release verification</p>
@@ -90,7 +90,7 @@
                 <li data-i18n="cookieBullet1">Led the technical side of 5 client projects at a time: estimates, architecture, releases, and support.</li>
                 <li data-i18n="cookieBullet2">Coordinated a team of 3 developers, set up code reviews, and led API and data design.</li>
                 <li data-i18n="cookieBullet3">Designed PostgreSQL and Supabase data models and built Node.js/Nitro services for authentication, payments, webhooks, and headless WordPress.</li>
-                <li data-i18n="cookieBullet4">Improved site speed with responsive WebP/AVIF images, lazy loading, LiteSpeed caching, and database tuning.</li>
+                <li data-i18n="cookieBullet4">Improved site speed with responsive WebP/AVIF images, lazy loading, LiteSpeed caching, and database tuning. On fundraisingbox.com, mobile LCP fell from 4.0 s to 1.7 s and the Lighthouse score rose from 55 to 98.</li>
               </ul>
               <p class="job__stack">Vue · Nuxt · React · Nitro · TypeScript · Node.js · PostgreSQL · Supabase · Docker · GitHub Actions · Mistral AI</p>
 
@@ -104,9 +104,9 @@
                   <section class="job__project-group" aria-labelledby="payments-case">
                     <h5 class="job__project-label" id="payments-case" data-i18n="paymentsCaseTitle">Donation checkout and payment backend</h5>
                     <ul>
-                      <li data-i18n="paymentsCaseBullet1">Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions.</li>
+                      <li data-i18n="paymentsCaseBullet1">Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions. The checkout handles 2,000+ donations a month.</li>
                       <li data-i18n="paymentsCaseBullet2">Providers can send the same webhook more than once, so each event is stored under a unique ID and processed only once. Idempotency keys protect payment requests from duplicates in the same way.</li>
-                      <li data-i18n="paymentsCaseBullet3">Integrated Stripe, PayPal, Micropayment, and Klarna, mapped their statuses to one set of states, and covered successful payments and failures with automated tests.</li>
+                      <li data-i18n="paymentsCaseBullet3">Integrated Stripe, PayPal, Micropayment, and Klarna, mapped their statuses to one set of states, and covered successful payments and failures with 150+ automated tests (80% coverage of payment code).</li>
                     </ul>
                   </section>
                   <section class="job__project-group" aria-labelledby="ai-case">
@@ -125,13 +125,9 @@
                     <h5 class="job__project-label" id="freii-case" data-i18n="freiiCaseTitle">freii for web, iOS, and Android</h5>
                     <p class="summary" data-i18n="selectedFreiiDetail">Built web and mobile features for freii, a 21-day media literacy program that aims to reach 500,000 students in Germany, Austria, and Switzerland by 2027. After the program, students’ awareness of internet use disorders rose from 20.3% to 85.6%. Web, iOS, and Android share Vue/Nuxt code, with native plugins behind Capacitor adapters.</p>
                   </section>
-                  <section class="job__project-group" aria-labelledby="avantgarde-case">
-                    <h5 class="job__project-label" id="avantgarde-case" data-i18n="avantgardeCaseTitle">Avantgarde Acoustic product configurator</h5>
-                    <p class="summary" data-i18n="avantgardeCaseDetail">Built a real-time loudspeaker configurator that connects directly to the online shop.</p>
-                  </section>
                   <section class="job__project-group" aria-labelledby="zaepfle-case">
                     <h5 class="job__project-label" id="zaepfle-case" data-i18n="zaepfleCaseTitle">Interactive experiences for brands, events, and healthcare</h5>
-                    <p class="summary" data-i18n="zaepfleCaseDetail">Developed the React app for Rothaus brewery’s ZÄPFLE Weg, a mobile tour with geolocation. Worked on the IAA Mobility 2023 XR tour, Dynamic Tours with personalized routes and real-time analytics for Hannover Messe 2025, and the Jägermeister interactive brand book (100,000+ activations in 30 days). Also worked on OutEdge, a crisis simulation for executives, and HeroComKi, a therapy diary app developed with LMU Klinikum München.</p>
+                    <p class="summary" data-i18n="zaepfleCaseDetail">Developed the React app for Rothaus brewery’s ZÄPFLE Weg, a mobile tour with geolocation, and Avantgarde Acoustic’s real-time loudspeaker configurator. Worked on the IAA Mobility 2023 XR tour, Dynamic Tours with personalized routes and real-time analytics for Hannover Messe 2025, and the Jägermeister interactive brand book (100,000+ activations in 30 days). Also worked on OutEdge, a crisis simulation for executives, and HeroComKi, a therapy diary app developed with LMU Klinikum München.</p>
                   </section>
                 </div>
               </section>
@@ -241,7 +237,7 @@
           cookieClientBullet: "Worked directly with client stakeholders in weekly calls, translated business requirements into technical specifications, and led technical discussions.",
           cookieBullet1: "Led the technical side of 5 client projects at a time: estimates, architecture, releases, and support.",
           cookieBullet2: "Coordinated a team of 3 developers, set up code reviews, and led API and data design.",
-          cookieBullet4: "Improved site speed with responsive WebP/AVIF images, lazy loading, LiteSpeed caching, and database tuning.",
+          cookieBullet4: "Improved site speed with responsive WebP/AVIF images, lazy loading, LiteSpeed caching, and database tuning. On fundraisingbox.com, mobile LCP fell from 4.0 s to 1.7 s and the Lighthouse score rose from 55 to 98.",
           upstaffDate: "2019 — 2022",
           upstaffBullet1: "Worked in a Scrum team on an internal platform’s Vue frontend, then on the WordPress and Python product.",
           upstaffBullet2: "Built Python and PostgreSQL backend features, Chrome extensions, and browser automation tools.",
@@ -258,7 +254,7 @@
           economics: "Enterprise Economics",
           economicsDegree: "Master’s degree",
           aiSkills: "AI Tools:",
-          aiSkillsDetail: "Claude Code, Codex, MCP servers, Claude and GPT models, Mistral AI integration",
+          aiSkillsDetail: "Claude Code, Codex, MCP servers, Claude and GPT models, LLM integration (Mistral AI)",
           aiWorkflowSkills: "AI Workflow:",
           aiWorkflowSkillsDetail: "agent rules and documentation (CLAUDE.md, AGENTS.md), spec-driven development, parallel agents, legacy refactoring, AI-assisted testing, engineer-led code review",
           selectedFreiiDetail: "Built web and mobile features for freii, a 21-day media literacy program that aims to reach 500,000 students in Germany, Austria, and Switzerland by 2027. After the program, students’ awareness of internet use disorders rose from 20.3% to 85.6%. Web, iOS, and Android share Vue/Nuxt code, with native plugins behind Capacitor adapters.",
@@ -267,9 +263,9 @@
           storycoreCaseTitle: "StoryCore, the studio’s headless CMS and digital experience platform",
           storycoreCaseDetail: "Took part in developing StoryCore, a modular digital experience platform (DXP) with an API-first headless architecture and its own project auditing and monitoring, and integrated Mistral AI for its chats and learning guides. It runs 15+ live corporate websites, online stores, and donation systems, including Magirus and Licht für die Welt. The modular Nuxt/Nitro app runs in Docker alongside a self-hosted Supabase stack (auth, REST, Realtime, PostgreSQL).",
           paymentsCaseTitle: "Donation checkout and payment backend",
-          paymentsCaseBullet1: "Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions.",
+          paymentsCaseBullet1: "Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions. The checkout handles 2,000+ donations a month.",
           paymentsCaseBullet2: "Providers can send the same webhook more than once, so each event is stored under a unique ID and processed only once. Idempotency keys protect payment requests from duplicates in the same way.",
-          paymentsCaseBullet3: "Integrated Stripe, PayPal, Micropayment, and Klarna, mapped their statuses to one set of states, and covered successful payments and failures with automated tests.",
+          paymentsCaseBullet3: "Integrated Stripe, PayPal, Micropayment, and Klarna, mapped their statuses to one set of states, and covered successful payments and failures with 150+ automated tests (80% coverage of payment code).",
           cmsCaseTitle: "Donation products for nonprofits",
           cmsCaseDetail: "Worked on 15+ donation shops, widgets, and fundraising calendars for clients such as foodwatch, Diakonie, and FundraisingBox. Built multi-step donation widgets on the FundraisingBox API and shops with a shared cart, CRM integration, and WordPress catalogs. Worked on Tap2Give for contactless card, Apple Pay, and Google Pay donations.",
           freiiCaseTitle: "freii for web, iOS, and Android",
@@ -280,10 +276,8 @@
           aiCaseDetail: "Set up how AI agents are used in development: I write and refine rules and documentation for each project, split work into tasks with a clear scope and acceptance criteria, and run independent tasks in parallel. Changes must pass automated tests and an engineer’s review before release. By my estimate, I complete typical tasks about 80% faster.",
           productionCaseTitle: "Services in production",
           productionCaseDetail: "Packaged services in Docker, delivered them through GitHub Actions CI/CD pipelines, and used Sentry, structured logging, and health checks to find problems. After launch, I investigated incidents, updated dependencies, and adapted integrations when providers changed their APIs, keeping uptime at 99.9%.",
-          avantgardeCaseTitle: "Avantgarde Acoustic product configurator",
-          avantgardeCaseDetail: "Built a real-time loudspeaker configurator that connects directly to the online shop.",
           zaepfleCaseTitle: "Interactive experiences for brands, events, and healthcare",
-          zaepfleCaseDetail: "Developed the React app for Rothaus brewery’s ZÄPFLE Weg, a mobile tour with geolocation. Worked on the IAA Mobility 2023 XR tour, Dynamic Tours with personalized routes and real-time analytics for Hannover Messe 2025, and the Jägermeister interactive brand book (100,000+ activations in 30 days). Also worked on OutEdge, a crisis simulation for executives, and HeroComKi, a therapy diary app developed with LMU Klinikum München.",
+          zaepfleCaseDetail: "Developed the React app for Rothaus brewery’s ZÄPFLE Weg, a mobile tour with geolocation, and Avantgarde Acoustic’s real-time loudspeaker configurator. Worked on the IAA Mobility 2023 XR tour, Dynamic Tours with personalized routes and real-time analytics for Hannover Messe 2025, and the Jägermeister interactive brand book (100,000+ activations in 30 days). Also worked on OutEdge, a crisis simulation for executives, and HeroComKi, a therapy diary app developed with LMU Klinikum München.",
           jetBullet3: "Worked on the online services portal of the Pension Fund of Ukraine.",
           projectsTitle: "Projects",
           projectsDetail: "Screenshots and links to selected projects are in my portfolio, along with earlier work:",
@@ -322,7 +316,7 @@
           cookieClientBullet: "Працював напряму з клієнтами на щотижневих дзвінках, перетворював бізнес-вимоги на технічні специфікації, вів технічні обговорення.",
           cookieBullet1: "Вів технічну частину 5 клієнтських проєктів одночасно: оцінка, архітектура, релізи й підтримка.",
           cookieBullet2: "Координував команду з 3 розробників, запровадив рев’ю коду, проєктував API та дані.",
-          cookieBullet4: "Прискорював сайти: адаптивні зображення WebP/AVIF, lazy loading, кеш LiteSpeed, оптимізація баз даних.",
+          cookieBullet4: "Прискорював сайти: адаптивні зображення WebP/AVIF, lazy loading, кеш LiteSpeed, оптимізація баз даних. На fundraisingbox.com мобільний LCP зменшився з 4,0 с до 1,7 с, а оцінка Lighthouse зросла з 55 до 98.",
           upstaffDate: "2019 — 2022",
           upstaffBullet1: "Працював у Scrum-команді: Vue-фронтенд внутрішньої платформи, потім продукт на WordPress та Python.",
           upstaffBullet2: "Розробляв серверні функції на Python і PostgreSQL, розширення Chrome та інструменти автоматизації.",
@@ -339,7 +333,7 @@
           economics: "Економіка підприємства",
           economicsDegree: "Ступінь магістра",
           aiSkills: "AI-інструменти:",
-          aiSkillsDetail: "Claude Code, Codex, MCP-сервери, моделі Claude і GPT, інтеграція Mistral AI",
+          aiSkillsDetail: "Claude Code, Codex, MCP-сервери, моделі Claude і GPT, інтеграція LLM (Mistral AI)",
           aiWorkflowSkills: "Робота з AI:",
           aiWorkflowSkillsDetail: "правила й документація для агентів (CLAUDE.md, AGENTS.md), розробка за специфікацією, паралельна робота агентів, рефакторинг старих проєктів, тестування з AI, рев’ю коду інженером",
           selectedFreiiDetail: "Розробляв веб- і мобільні функції для freii, 21-денної програми з медіаграмотності, що до 2027 року має охопити 500 000 учнів у Німеччині, Австрії та Швейцарії. Після неї обізнаність учнів про інтернет-залежність зросла з 20,3% до 85,6%. Веб, iOS та Android мають спільний код на Vue/Nuxt і Capacitor.",
@@ -348,9 +342,9 @@
           storycoreCaseTitle: "StoryCore, headless CMS і digital experience platform студії",
           storycoreCaseDetail: "Брав участь у розробці StoryCore, модульної digital experience platform (DXP) з API-first headless-архітектурою та власним аудитом і моніторингом проєктів, інтегрував у неї Mistral AI для навчальних чатів і гайдів. На ній працюють 15+ корпоративних сайтів, магазинів і систем пожертв, зокрема Magirus і Licht für die Welt. Застосунок Nuxt/Nitro працює в Docker поруч із власним сервером Supabase (auth, REST, Realtime, PostgreSQL).",
           paymentsCaseTitle: "Форма пожертв і платіжний бекенд",
-          paymentsCaseBullet1: "Відокремив форму оплати на Nuxt від платіжної логіки, яка працює в ендпоінтах Nitro/Node.js із серверною валідацією та транзакціями PostgreSQL.",
+          paymentsCaseBullet1: "Відокремив форму оплати на Nuxt від платіжної логіки, яка працює в ендпоінтах Nitro/Node.js із серверною валідацією та транзакціями PostgreSQL. Через форму проходить 2000+ пожертв на місяць.",
           paymentsCaseBullet2: "Провайдери можуть надсилати той самий вебхук кілька разів, тому кожна подія має унікальний ID й обробляється лише один раз. Від повторних платіжних запитів захищають ключі ідемпотентності.",
-          paymentsCaseBullet3: "Інтегрував Stripe, PayPal, Micropayment і Klarna, звів їхні статуси до єдиного набору станів і покрив автотестами успішні платежі та збої.",
+          paymentsCaseBullet3: "Інтегрував Stripe, PayPal, Micropayment і Klarna, звів їхні статуси до єдиного набору станів і покрив успішні платежі та збої автотестами (150+ тестів, 80% платіжного коду).",
           cmsCaseTitle: "Продукти для збору пожертв",
           cmsCaseDetail: "Працював над 15+ магазинами пожертв, віджетами й календарями, зокрема для foodwatch, Diakonie і FundraisingBox. Розробляв багатокрокові віджети на API FundraisingBox і магазини зі спільним кошиком, CRM і каталогами у WordPress. Працював над Tap2Give: безконтактні пожертви карткою, Apple Pay і Google Pay.",
           freiiCaseTitle: "freii для вебу, iOS та Android",
@@ -361,10 +355,8 @@
           aiCaseDetail: "Налагодив роботу AI-агентів у розробці: пишу й уточнюю правила та документацію для кожного проєкту, ділю роботу на задачі з чіткими межами й критеріями приймання, а незалежні задачі запускаю паралельно. Перед релізом зміни проходять автотести й рев’ю інженера. За моєю оцінкою, типові задачі роблю на 80% швидше.",
           productionCaseTitle: "Сервіси в продакшні",
           productionCaseDetail: "Пакував сервіси в Docker і доставляв через CI/CD на GitHub Actions, а проблеми відстежував через Sentry, структуровані логи й health checks. Після запуску розбирав інциденти, оновлював залежності й адаптував інтеграції, коли провайдери змінювали свої API. Uptime — 99,9%.",
-          avantgardeCaseTitle: "Конфігуратор Avantgarde Acoustic",
-          avantgardeCaseDetail: "Розробив конфігуратор акустичних систем у реальному часі, напряму поєднаний з інтернет-магазином.",
           zaepfleCaseTitle: "Інтерактивні проєкти для брендів, подій і медицини",
-          zaepfleCaseDetail: "Розробляв React-застосунок ZÄPFLE Weg для броварні Rothaus, мобільний тур із геолокацією. Працював над XR-туром IAA Mobility 2023, Dynamic Tours із персональними маршрутами й аналітикою в реальному часі для Hannover Messe 2025 та інтерактивним брендбуком Jägermeister (100 000+ активацій за 30 днів). Також працював над кризовою симуляцією OutEdge і щоденником для терапії HeroComKi (з LMU Klinikum München).",
+          zaepfleCaseDetail: "Розробляв React-застосунок ZÄPFLE Weg для броварні Rothaus, мобільний тур із геолокацією, і конфігуратор акустики Avantgarde Acoustic. Працював над XR-туром IAA Mobility 2023, Dynamic Tours із персональними маршрутами й аналітикою в реальному часі для Hannover Messe 2025 та інтерактивним брендбуком Jägermeister (100 000+ активацій за 30 днів). Також працював над кризовою симуляцією OutEdge і щоденником для терапії HeroComKi (з LMU Klinikum München).",
           jetBullet3: "Працював над порталом електронних послуг Пенсійного фонду України.",
           projectsTitle: "Проєкти",
           projectsDetail: "Скриншоти й посилання на вибрані проєкти є в моєму портфоліо, разом із попередніми роботами:",

@@ -506,7 +506,7 @@ ul {
 
 @page {
   size: A4;
-  margin: 10mm 12mm;
+  margin: 8mm 12mm;
 }
 
 @media print {
@@ -549,7 +549,7 @@ ul {
   }
 
   .page-header {
-    margin-bottom: 5mm;
+    margin-bottom: 4mm;
   }
 
   .job li + li {
@@ -565,6 +565,6 @@ ul {
   }
 
   .section {
-    margin-top: 4mm;
+    margin-top: 3mm;
   }
 }
