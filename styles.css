@@ -520,7 +520,8 @@ ul {
     line-height: 1.3;
   }
 
-  .toolbar {
+  .toolbar,
+  .job__section--portfolio {
     display: none;
   }
 

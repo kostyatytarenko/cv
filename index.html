@@ -27,8 +27,8 @@
         }
       }
     </script>
-    <link rel="stylesheet" href="styles.css?v=7" />
-    <script src="language.js?v=2" defer onerror="document.documentElement.classList.remove('pending-translation')"></script>
+    <link rel="stylesheet" href="styles.css?v=8" />
+    <script src="language.js?v=3" defer onerror="document.documentElement.classList.remove('pending-translation')"></script>
   </head>
   <body>
     <nav class="toolbar" aria-label="Resume controls" data-i18n-aria-label="controlsLabel">
@@ -53,8 +53,8 @@
 
         <section class="section" aria-labelledby="summary-title">
           <h2 class="section-title" id="summary-title" data-i18n="summaryTitle">Profile</h2>
-          <p class="summary" data-i18n="summary">I’m a full-stack engineer with 9+ years of experience building websites, online stores, mobile apps, and payment systems. I work mostly in TypeScript and cover the whole product: Vue and React interfaces, Node.js APIs, PostgreSQL databases, and payment and CMS integrations. I take projects from the first estimate through release and production support.</p>
-          <p class="summary" data-i18n="summaryApproach">AI coding agents, Claude Code and Codex, are part of my daily work, both for new features and for refactoring legacy projects. Working with them also helps me adapt quickly to a new tech stack. I give them documentation and clear rules, so they follow the plan and the project’s architecture. New and changed code requires automated tests, and I remain responsible for architecture, code quality, and releases.</p>
+          <p class="summary" data-i18n="summary">Senior Full-Stack Engineer with 9+ years of experience designing and delivering scalable web applications, robust APIs, and secure backend integrations. Specialized in TypeScript, Vue/React, Node.js, and PostgreSQL, with a strong focus on clean architecture, comprehensive automated testing, and production reliability.</p>
+          <p class="summary" data-i18n="summaryApproach">AI-assisted engineering speeds up my delivery: I use Claude Code and Codex daily to build features, refactor legacy projects, and adapt quickly to a new tech stack. The agents work from documentation and clear rules, so they follow the plan and the project’s architecture. New and changed code requires automated tests, and I remain responsible for architecture, code quality, and releases.</p>
         </section>
 
         <section class="section" aria-labelledby="skills-title">
@@ -85,28 +85,28 @@
                 <span data-i18n="cookieEmployment"> — Remote · Digital product studio serving EU NGOs, healthtech, and consumer brands</span>
               </p>
               <ul>
-                <li data-i18n="cookieProjectsBullet">Worked on dozens of projects for clients including Doctors Without Borders, UN Women, CBM, Plan International, McDonald’s, LEGO, and Jägermeister.</li>
-                <li data-i18n="cookieBullet1">Led the technical side of several projects at a time: estimated the work, chose the architecture, and handled releases and production support.</li>
-                <li data-i18n="cookieBullet2">Coordinated team development, set up code review practices, and made API and data design decisions.</li>
+                <li data-i18n="cookieProjectsBullet">Delivered solutions across 25+ projects for clients including Doctors Without Borders, UN Women, CBM, Superga, McDonald’s, LEGO, and Jägermeister.</li>
+                <li data-i18n="cookieClientBullet">Worked directly with client stakeholders, translated business requirements into technical specifications, and led technical discussions.</li>
+                <li data-i18n="cookieBullet1">Led the technical side of several client projects at a time: estimates, architecture, releases, and support.</li>
+                <li data-i18n="cookieBullet2">Coordinated team development, set up code reviews, and led API and data design.</li>
                 <li data-i18n="cookieBullet3">Designed PostgreSQL and Supabase data models and built Node.js/Nitro services for authentication, payments, webhooks, and headless WordPress.</li>
-                <li data-i18n="cookieMistralBullet">Took part in developing the StoryCore CMS and integrated Mistral AI for chats and guides that teach users.</li>
                 <li data-i18n="cookieBullet4">Sped up high-traffic pages by optimizing rendering, asset loading, and delivery through AWS S3/CloudFront.</li>
               </ul>
-              <p class="job__stack">Vue · Nuxt · React · Nitro · TypeScript · Node.js · PostgreSQL · Supabase · Docker · Mistral AI</p>
+              <p class="job__stack">Vue · Nuxt · React · Nitro · TypeScript · Node.js · PostgreSQL · Supabase · AWS · Docker · GitHub Actions · Mistral AI</p>
 
               <section class="job__section" aria-labelledby="cases-title">
                 <h4 id="cases-title" data-i18n="casesTitle">Selected work</h4>
                 <div class="job__project-groups">
                   <section class="job__project-group" aria-labelledby="storycore-case">
-                    <h5 class="job__project-label" id="storycore-case" data-i18n="storycoreCaseTitle">StoryCore, the studio’s own CMS</h5>
-                    <p class="summary" data-i18n="storycoreCaseDetail">Took part in developing StoryCore, an in-house CMS with its own project auditing and monitoring system, AI chats, learning guides, and other features. It is used to build corporate websites, online stores, donation systems, and widgets embedded in third-party sites. It runs 15+ live websites, including Magirus and Licht für die Welt.</p>
+                    <h5 class="job__project-label" id="storycore-case" data-i18n="storycoreCaseTitle">StoryCore, the studio’s headless CMS and digital experience platform</h5>
+                    <p class="summary" data-i18n="storycoreCaseDetail">Took part in developing StoryCore, a modular digital experience platform (DXP) with an API-first headless architecture and its own project auditing and monitoring, and integrated Mistral AI for its chats and learning guides. It runs 15+ live corporate websites, online stores, and donation systems, including Magirus and Licht für die Welt.</p>
                   </section>
                   <section class="job__project-group" aria-labelledby="payments-case">
                     <h5 class="job__project-label" id="payments-case" data-i18n="paymentsCaseTitle">Donation checkout and payment backend</h5>
                     <ul>
                       <li data-i18n="paymentsCaseBullet1">Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions.</li>
                       <li data-i18n="paymentsCaseBullet2">Providers can send the same webhook more than once, so each event is stored under a unique ID and processed only once. Idempotency keys protect payment requests from duplicates in the same way.</li>
-                      <li data-i18n="paymentsCaseBullet3">Every provider names payment statuses differently. I mapped them to one set of states and covered both successful payments and failures with automated tests.</li>
+                      <li data-i18n="paymentsCaseBullet3">Integrated payment providers, mapped their different statuses to one set of states, and covered both successful payments and failures with automated tests.</li>
                     </ul>
                   </section>
                   <section class="job__project-group" aria-labelledby="ai-case">
@@ -115,24 +115,28 @@
                   </section>
                   <section class="job__project-group" aria-labelledby="production-case">
                     <h5 class="job__project-label" id="production-case" data-i18n="productionCaseTitle">Services in production</h5>
-                    <p class="summary" data-i18n="productionCaseDetail">Packaged services in Docker, delivered them through GitHub Actions, and used Sentry, structured logging, and health checks to find problems. After launch, I investigated incidents, updated dependencies, and adapted integrations when providers changed their APIs.</p>
+                    <p class="summary" data-i18n="productionCaseDetail">Packaged services in Docker, delivered them through GitHub Actions CI/CD pipelines, and used Sentry, structured logging, and health checks to find problems. After launch, I investigated incidents, updated dependencies, and adapted integrations when providers changed their APIs.</p>
                   </section>
                   <section class="job__project-group" aria-labelledby="cms-case">
                     <h5 class="job__project-label" id="cms-case" data-i18n="cmsCaseTitle">Donation products for nonprofits</h5>
-                    <p class="summary" data-i18n="cmsCaseDetail">Worked on 15+ donation shops, widgets, and fundraising calendars for clients such as foodwatch, Diakonie, and FundraisingBox. Built catalogs that editors manage in WordPress and the storefront loads through the REST API.</p>
+                    <p class="summary" data-i18n="cmsCaseDetail">Worked on 15+ donation shops, widgets, and fundraising calendars for clients such as foodwatch, Diakonie, and FundraisingBox. Built multi-step donation widgets on the FundraisingBox API and shops with a shared cart, CRM integration, and WordPress catalogs. Worked on Tap2Give for contactless card, Apple Pay, and Google Pay donations.</p>
                   </section>
                   <section class="job__project-group" aria-labelledby="freii-case">
                     <h5 class="job__project-label" id="freii-case" data-i18n="freiiCaseTitle">freii for web, iOS, and Android</h5>
-                    <p class="summary" data-i18n="selectedFreiiDetail">Built web and mobile features for freii, a media literacy program used in German schools. All three platforms share Vue/Nuxt code for business logic, API access, state, and UI, with native plugins behind Capacitor adapters.</p>
+                    <p class="summary" data-i18n="selectedFreiiDetail">Built web and mobile features for freii, a 21-day media literacy program for students aged 12–13. After the program, students’ awareness of internet use disorders rose from 20.3% to 85.6%. Web, iOS, and Android share Vue/Nuxt code for business logic, API access, state, and UI, with native plugins behind Capacitor adapters.</p>
+                  </section>
+                  <section class="job__project-group" aria-labelledby="avantgarde-case">
+                    <h5 class="job__project-label" id="avantgarde-case" data-i18n="avantgardeCaseTitle">Avantgarde Acoustic product configurator</h5>
+                    <p class="summary" data-i18n="avantgardeCaseDetail">Built a real-time loudspeaker configurator that connects directly to the online shop.</p>
                   </section>
                   <section class="job__project-group" aria-labelledby="zaepfle-case">
-                    <h5 class="job__project-label" id="zaepfle-case" data-i18n="zaepfleCaseTitle">ZÄPFLE Weg, a mobile brewery tour in React</h5>
-                    <p class="summary" data-i18n="zaepfleCaseDetail">Developed the React app for Rothaus brewery’s interactive tour. It runs in phone browsers and uses geolocation.</p>
+                    <h5 class="job__project-label" id="zaepfle-case" data-i18n="zaepfleCaseTitle">Interactive experiences for brands, events, and healthcare</h5>
+                    <p class="summary" data-i18n="zaepfleCaseDetail">Developed the React app for Rothaus brewery’s ZÄPFLE Weg, a mobile tour with geolocation. Worked on the IAA Mobility 2023 XR tour, Dynamic Tours with personalized routes and real-time analytics for Hannover Messe 2025, and the Jägermeister interactive brand book (100,000+ activations in 30 days). Also worked on OutEdge, a crisis simulation for executives, and HeroComKi, a therapy diary app developed with LMU Klinikum München.</p>
                   </section>
                 </div>
               </section>
 
-              <section class="job__section" aria-labelledby="projects-title">
+              <section class="job__section job__section--portfolio" aria-labelledby="projects-title">
                 <h4 id="projects-title" data-i18n="projectsTitle">Projects</h4>
                 <p class="summary" data-i18n="projectsDetail">Screenshots and links to selected projects are in my portfolio, along with earlier work:</p>
                 <p class="job__projects"><a href="portfolio/" data-portfolio-link data-i18n="openPortfolio">Open portfolio</a></p>
@@ -149,8 +153,7 @@
               </p>
               <ul>
                 <li data-i18n="upstaffBullet1">Started on the Vue frontend of an internal operations platform, then moved to full-stack work on the public product, with WordPress as the CMS.</li>
-                <li data-i18n="upstaffBullet2">Built backend features with Python and PostgreSQL.</li>
-                <li data-i18n="upstaffBullet3">Built Chrome extensions and browser automation tools.</li>
+                <li data-i18n="upstaffBullet2">Built Python and PostgreSQL backend features, Chrome extensions, and browser automation tools.</li>
                 <li data-i18n="upstaffBullet4">Packaged the application in Docker for reproducible deployments; improved page speed and technical SEO.</li>
               </ul>
               <p class="job__stack">Vue · WordPress · PHP · Python · PostgreSQL · Docker</p>
@@ -163,7 +166,7 @@
               <p class="job__company" data-i18n="dmdCompany">DMD Binary — Concurrent with JetBrain</p>
               <ul>
                 <li data-i18n="dmdBullet1">Developed Raffall features in PHP with the Yii2 framework.</li>
-                <li data-i18n="dmdBullet2">Built SHS100 on WordPress with a custom theme and ACF, and worked on Vue frontends for partner companies’ clients.</li>
+                <li data-i18n="dmdBullet2">Built SHS100 on WordPress with a custom theme and ACF, and built Vue frontends for partner companies.</li>
               </ul>
               <p class="job__stack">PHP · Yii2 · WordPress · ACF · Vue</p>
             </article>
@@ -178,7 +181,7 @@
               </p>
               <ul>
                 <li data-i18n="jetBullet3">Worked on the online services portal of the Pension Fund of Ukraine.</li>
-                <li data-i18n="jetBullet1">Built and launched client websites on WordPress with custom PHP themes and ACF.</li>
+                <li data-i18n="jetBullet1">Worked on 10 client projects; built and launched WordPress sites with custom PHP themes and ACF.</li>
                 <li data-i18n="jetBullet2">Introduced Vue interfaces that work with WordPress through its REST API.</li>
               </ul>
               <p class="job__stack">PHP · WordPress · ACF · JavaScript · Vue · REST API</p>
@@ -217,8 +220,8 @@
           role: "Full-Stack / Product Engineer",
           location: "Ukraine (EET/EEST) · Remote · EU working hours · B2B / Contract",
           summaryTitle: "Profile",
-          summary: "I’m a full-stack engineer with 9+ years of experience building websites, online stores, mobile apps, and payment systems. I work mostly in TypeScript and cover the whole product: Vue and React interfaces, Node.js APIs, PostgreSQL databases, and payment and CMS integrations. I take projects from the first estimate through release and production support.",
-          summaryApproach: "AI coding agents, Claude Code and Codex, are part of my daily work, both for new features and for refactoring legacy projects. Working with them also helps me adapt quickly to a new tech stack. I give them documentation and clear rules, so they follow the plan and the project’s architecture. New and changed code requires automated tests, and I remain responsible for architecture, code quality, and releases.",
+          summary: "Senior Full-Stack Engineer with 9+ years of experience designing and delivering scalable web applications, robust APIs, and secure backend integrations. Specialized in TypeScript, Vue/React, Node.js, and PostgreSQL, with a strong focus on clean architecture, comprehensive automated testing, and production reliability.",
+          summaryApproach: "AI-assisted engineering speeds up my delivery: I use Claude Code and Codex daily to build features, refactor legacy projects, and adapt quickly to a new tech stack. The agents work from documentation and clear rules, so they follow the plan and the project’s architecture. New and changed code requires automated tests, and I remain responsible for architecture, code quality, and releases.",
           skillsTitle: "Skills",
           frontendSkills: "Frontend:",
           backendSkills: "Backend:",
@@ -234,21 +237,20 @@
           jetRole: "Full-Stack Engineer (WordPress) · Full-time",
           cookieDate: "2022 — Present",
           cookieEmployment: " — Remote · Digital product studio serving EU NGOs, healthtech, and consumer brands",
-          cookieProjectsBullet: "Worked on dozens of projects for clients including Doctors Without Borders, UN Women, CBM, Plan International, McDonald’s, LEGO, and Jägermeister.",
-          cookieMistralBullet: "Took part in developing the StoryCore CMS and integrated Mistral AI for chats and guides that teach users.",
-          cookieBullet1: "Led the technical side of several projects at a time: estimated the work, chose the architecture, and handled releases and production support.",
-          cookieBullet2: "Coordinated team development, set up code review practices, and made API and data design decisions.",
+          cookieProjectsBullet: "Delivered solutions across 25+ projects for clients including Doctors Without Borders, UN Women, CBM, Superga, McDonald’s, LEGO, and Jägermeister.",
+          cookieClientBullet: "Worked directly with client stakeholders, translated business requirements into technical specifications, and led technical discussions.",
+          cookieBullet1: "Led the technical side of several client projects at a time: estimates, architecture, releases, and support.",
+          cookieBullet2: "Coordinated team development, set up code reviews, and led API and data design.",
           cookieBullet4: "Sped up high-traffic pages by optimizing rendering, asset loading, and delivery through AWS S3/CloudFront.",
           upstaffDate: "2019 — 2022",
           upstaffBullet1: "Started on the Vue frontend of an internal operations platform, then moved to full-stack work on the public product, with WordPress as the CMS.",
-          upstaffBullet2: "Built backend features with Python and PostgreSQL.",
-          upstaffBullet3: "Built Chrome extensions and browser automation tools.",
+          upstaffBullet2: "Built Python and PostgreSQL backend features, Chrome extensions, and browser automation tools.",
           upstaffBullet4: "Packaged the application in Docker for reproducible deployments; improved page speed and technical SEO.",
           dmdDate: "2018 — 2019",
           dmdCompany: "DMD Binary — Concurrent with JetBrain",
           dmdBullet1: "Developed Raffall features in PHP with the Yii2 framework.",
           jetDate: "2017 — 2019",
-          jetBullet1: "Built and launched client websites on WordPress with custom PHP themes and ACF.",
+          jetBullet1: "Worked on 10 client projects; built and launched WordPress sites with custom PHP themes and ACF.",
           educationTitle: "Education",
           engineering: "Welding Engineering",
           academy: "Donbas State Engineering Academy",
@@ -259,27 +261,29 @@
           aiSkillsDetail: "Claude Code, Codex, MCP servers, Claude and GPT models, Mistral AI integration",
           aiWorkflowSkills: "AI Workflow:",
           aiWorkflowSkillsDetail: "agent rules and documentation (CLAUDE.md, AGENTS.md), spec-driven development, parallel agents, legacy refactoring, AI-assisted testing, engineer-led code review",
-          selectedFreiiDetail: "Built web and mobile features for freii, a media literacy program used in German schools. All three platforms share Vue/Nuxt code for business logic, API access, state, and UI, with native plugins behind Capacitor adapters.",
+          selectedFreiiDetail: "Built web and mobile features for freii, a 21-day media literacy program for students aged 12–13. After the program, students’ awareness of internet use disorders rose from 20.3% to 85.6%. Web, iOS, and Android share Vue/Nuxt code for business logic, API access, state, and UI, with native plugins behind Capacitor adapters.",
           cookieBullet3: "Designed PostgreSQL and Supabase data models and built Node.js/Nitro services for authentication, payments, webhooks, and headless WordPress.",
           casesTitle: "Selected work",
-          storycoreCaseTitle: "StoryCore, the studio’s own CMS",
-          storycoreCaseDetail: "Took part in developing StoryCore, an in-house CMS with its own project auditing and monitoring system, AI chats, learning guides, and other features. It is used to build corporate websites, online stores, donation systems, and widgets embedded in third-party sites. It runs 15+ live websites, including Magirus and Licht für die Welt.",
+          storycoreCaseTitle: "StoryCore, the studio’s headless CMS and digital experience platform",
+          storycoreCaseDetail: "Took part in developing StoryCore, a modular digital experience platform (DXP) with an API-first headless architecture and its own project auditing and monitoring, and integrated Mistral AI for its chats and learning guides. It runs 15+ live corporate websites, online stores, and donation systems, including Magirus and Licht für die Welt.",
           paymentsCaseTitle: "Donation checkout and payment backend",
           paymentsCaseBullet1: "Separated the Nuxt checkout from the payment logic, which runs in Nitro/Node.js endpoints with server-side validation and PostgreSQL transactions.",
           paymentsCaseBullet2: "Providers can send the same webhook more than once, so each event is stored under a unique ID and processed only once. Idempotency keys protect payment requests from duplicates in the same way.",
-          paymentsCaseBullet3: "Every provider names payment statuses differently. I mapped them to one set of states and covered both successful payments and failures with automated tests.",
+          paymentsCaseBullet3: "Integrated payment providers, mapped their different statuses to one set of states, and covered both successful payments and failures with automated tests.",
           cmsCaseTitle: "Donation products for nonprofits",
-          cmsCaseDetail: "Worked on 15+ donation shops, widgets, and fundraising calendars for clients such as foodwatch, Diakonie, and FundraisingBox. Built catalogs that editors manage in WordPress and the storefront loads through the REST API.",
+          cmsCaseDetail: "Worked on 15+ donation shops, widgets, and fundraising calendars for clients such as foodwatch, Diakonie, and FundraisingBox. Built multi-step donation widgets on the FundraisingBox API and shops with a shared cart, CRM integration, and WordPress catalogs. Worked on Tap2Give for contactless card, Apple Pay, and Google Pay donations.",
           freiiCaseTitle: "freii for web, iOS, and Android",
-          dmdBullet2: "Built SHS100 on WordPress with a custom theme and ACF, and worked on Vue frontends for partner companies’ clients.",
+          dmdBullet2: "Built SHS100 on WordPress with a custom theme and ACF, and built Vue frontends for partner companies.",
           jetBullet2: "Introduced Vue interfaces that work with WordPress through its REST API.",
           dataSkills: "Data & Integrations:",
           aiCaseTitle: "Development workflow with AI agents",
           aiCaseDetail: "Set up how AI agents are used in development: I write and refine rules and documentation for each project, split work into tasks with a clear scope and acceptance criteria, and run independent tasks in parallel. Changes must pass automated tests and an engineer’s review before release.",
           productionCaseTitle: "Services in production",
-          productionCaseDetail: "Packaged services in Docker, delivered them through GitHub Actions, and used Sentry, structured logging, and health checks to find problems. After launch, I investigated incidents, updated dependencies, and adapted integrations when providers changed their APIs.",
-          zaepfleCaseTitle: "ZÄPFLE Weg, a mobile brewery tour in React",
-          zaepfleCaseDetail: "Developed the React app for Rothaus brewery’s interactive tour. It runs in phone browsers and uses geolocation.",
+          productionCaseDetail: "Packaged services in Docker, delivered them through GitHub Actions CI/CD pipelines, and used Sentry, structured logging, and health checks to find problems. After launch, I investigated incidents, updated dependencies, and adapted integrations when providers changed their APIs.",
+          avantgardeCaseTitle: "Avantgarde Acoustic product configurator",
+          avantgardeCaseDetail: "Built a real-time loudspeaker configurator that connects directly to the online shop.",
+          zaepfleCaseTitle: "Interactive experiences for brands, events, and healthcare",
+          zaepfleCaseDetail: "Developed the React app for Rothaus brewery’s ZÄPFLE Weg, a mobile tour with geolocation. Worked on the IAA Mobility 2023 XR tour, Dynamic Tours with personalized routes and real-time analytics for Hannover Messe 2025, and the Jägermeister interactive brand book (100,000+ activations in 30 days). Also worked on OutEdge, a crisis simulation for executives, and HeroComKi, a therapy diary app developed with LMU Klinikum München.",
           jetBullet3: "Worked on the online services portal of the Pension Fund of Ukraine.",
           projectsTitle: "Projects",
           projectsDetail: "Screenshots and links to selected projects are in my portfolio, along with earlier work:",
@@ -297,8 +301,8 @@
           role: "Full-Stack / Product Engineer",
           location: "Україна (EET/EEST) · Віддалено · Робочі години ЄС · B2B / контракт",
           summaryTitle: "Профіль",
-          summary: "Я full-stack інженер із понад 9 роками досвіду: розробляю сайти, інтернет-магазини, мобільні застосунки та платіжні рішення. Працюю переважно з TypeScript і охоплюю весь продукт: інтерфейси на Vue та React, API на Node.js, бази даних PostgreSQL, інтеграції з платіжними системами й CMS. Веду проєкти від першої оцінки до релізу й підтримки в продакшні.",
-          summaryApproach: "Щодня працюю з AI-агентами Claude Code і Codex: розробляю нові функції та рефакторю старі проєкти. Завдяки роботі з AI швидко адаптуюся до іншого технологічного стека. Обов’язково додаю для агентів документацію та чіткі правила, щоб вони дотримувалися плану й архітектури проєкту. Новий і змінений код покриваю автотестами, а за архітектуру, якість коду й релізи відповідаю я.",
+          summary: "Senior Full-Stack Engineer із понад 9 роками досвіду проєктування та розробки масштабованих вебзастосунків, надійних API й безпечних серверних інтеграцій. Спеціалізуюся на TypeScript, Vue/React, Node.js і PostgreSQL, приділяю особливу увагу чистій архітектурі, комплексному автотестуванню та стабільній роботі в продакшні.",
+          summaryApproach: "AI-інструменти прискорюють мою роботу: щодня використовую Claude Code і Codex, щоб розробляти нові функції, рефакторити старі проєкти та швидко адаптуватися до іншого технологічного стека. Агенти працюють за документацією та чіткими правилами, тому дотримуються плану й архітектури проєкту. Новий і змінений код покриваю автотестами, а за архітектуру, якість коду й релізи відповідаю я.",
           skillsTitle: "Навички",
           frontendSkills: "Frontend:",
           backendSkills: "Backend:",
@@ -314,21 +318,20 @@
           jetRole: "Full-Stack Engineer (WordPress) · повна зайнятість",
           cookieDate: "2022 — дотепер",
           cookieEmployment: " — віддалено · Digital product studio для NGO, healthtech і consumer-брендів ЄС",
-          cookieProjectsBullet: "Працював над десятками проєктів для клієнтів, серед яких Doctors Without Borders, UN Women, CBM, Plan International, McDonald’s, LEGO і Jägermeister.",
-          cookieMistralBullet: "Брав участь у розробці CMS StoryCore, інтегрував у неї Mistral AI для навчальних чатів і гайдів.",
-          cookieBullet1: "Вів технічну частину кількох проєктів одночасно: оцінював роботу, обирав архітектуру, відповідав за релізи й підтримку в продакшні.",
-          cookieBullet2: "Координував розробку в команді, запровадив рев’ю коду, ухвалював рішення щодо API та даних.",
+          cookieProjectsBullet: "Реалізував рішення у 25+ проєктах для клієнтів, серед яких Doctors Without Borders, UN Women, CBM, Superga, McDonald’s, LEGO і Jägermeister.",
+          cookieClientBullet: "Працював напряму з клієнтами, перетворював бізнес-вимоги на технічні специфікації, вів технічні обговорення.",
+          cookieBullet1: "Вів технічну частину кількох клієнтських проєктів одночасно: оцінка, архітектура, релізи й підтримка.",
+          cookieBullet2: "Координував розробку в команді, запровадив рев’ю коду, проєктував API та дані.",
           cookieBullet4: "Прискорював сторінки з високим трафіком: рендеринг, ресурси, доставка через AWS S3/CloudFront.",
           upstaffDate: "2019 — 2022",
           upstaffBullet1: "Почав із фронтенду на Vue для внутрішньої операційної платформи, потім перейшов до full-stack розробки публічного продукту з WordPress як CMS.",
-          upstaffBullet2: "Розробляв серверні функції на Python і PostgreSQL.",
-          upstaffBullet3: "Створював розширення Chrome та інструменти браузерної автоматизації.",
-          upstaffBullet4: "Пакував застосунок у Docker для відтворюваного розгортання, покращував швидкодію й технічне SEO.",
+          upstaffBullet2: "Розробляв серверні функції на Python і PostgreSQL, розширення Chrome та інструменти автоматизації.",
+          upstaffBullet4: "Пакував застосунок у Docker, покращив швидкодію сторінок і технічне SEO.",
           dmdDate: "2018 — 2019",
           dmdCompany: "DMD Binary — паралельно з JetBrain",
           dmdBullet1: "Розробляв функції Raffall на PHP з фреймворком Yii2.",
           jetDate: "2017 — 2019",
-          jetBullet1: "Розробляв і запускав клієнтські сайти на WordPress із власними PHP-темами та ACF.",
+          jetBullet1: "Працював над 10 клієнтськими проєктами, запускав сайти на WordPress із власними PHP-темами та ACF.",
           educationTitle: "Освіта",
           engineering: "Технологія та устаткування зварювання",
           academy: "Донбаська державна машинобудівна академія",
@@ -339,27 +342,29 @@
           aiSkillsDetail: "Claude Code, Codex, MCP-сервери, моделі Claude і GPT, інтеграція Mistral AI",
           aiWorkflowSkills: "Робота з AI:",
           aiWorkflowSkillsDetail: "правила й документація для агентів (CLAUDE.md, AGENTS.md), розробка за специфікацією, паралельна робота агентів, рефакторинг старих проєктів, тестування з AI, рев’ю коду інженером",
-          selectedFreiiDetail: "Розробляв веб- і мобільні функції для freii, програми з медіаграмотності для шкіл Німеччини. Усі три платформи мають спільний код на Vue/Nuxt: бізнес-логіку, API, стан та UI. Нативні плагіни винесені за адаптери Capacitor.",
+          selectedFreiiDetail: "Розробляв веб- і мобільні функції для freii, 21-денної програми з медіаграмотності для учнів 12–13 років. Після програми обізнаність учнів про розлади, пов’язані з інтернетом, зросла з 20,3% до 85,6%. Веб, iOS та Android мають спільний код на Vue/Nuxt: бізнес-логіку, API, стан та UI. Нативні плагіни винесені за адаптери Capacitor.",
           cookieBullet3: "Проєктував моделі даних у PostgreSQL і Supabase та розробляв сервіси на Node.js/Nitro для авторизації, платежів, вебхуків і headless WordPress.",
           casesTitle: "Вибрані кейси",
-          storycoreCaseTitle: "StoryCore, власна CMS студії",
-          storycoreCaseDetail: "Брав участь у розробці StoryCore, внутрішньої CMS із власною системою аудиту й моніторингу проєктів, AI-чатами, гайдами та іншими функціями. На ній створюють корпоративні сайти, інтернет-магазини, системи пожертв і віджети для сторонніх проєктів. На ній уже працюють 15+ сайтів, зокрема Magirus і Licht für die Welt.",
+          storycoreCaseTitle: "StoryCore, headless CMS і digital experience platform студії",
+          storycoreCaseDetail: "Брав участь у розробці StoryCore, модульної digital experience platform (DXP) з API-first headless-архітектурою та власним аудитом і моніторингом проєктів, інтегрував у неї Mistral AI для навчальних чатів і гайдів. На ній працюють 15+ корпоративних сайтів, магазинів і систем пожертв, зокрема Magirus і Licht für die Welt.",
           paymentsCaseTitle: "Форма пожертв і платіжний бекенд",
           paymentsCaseBullet1: "Відокремив форму оплати на Nuxt від платіжної логіки, яка працює в ендпоінтах Nitro/Node.js із серверною валідацією та транзакціями PostgreSQL.",
           paymentsCaseBullet2: "Провайдери можуть надсилати той самий вебхук кілька разів, тому кожна подія має унікальний ID й обробляється лише один раз. Від повторних платіжних запитів захищають ключі ідемпотентності.",
-          paymentsCaseBullet3: "Кожен провайдер називає статуси платежів по-своєму. Я звів їх до єдиного набору станів і покрив автоматизованими тестами як успішні платежі, так і збої.",
+          paymentsCaseBullet3: "Інтегрував платіжні провайдери, звів їхні статуси до єдиного набору станів і покрив автоматизованими тестами як успішні платежі, так і збої.",
           cmsCaseTitle: "Продукти для збору пожертв",
-          cmsCaseDetail: "Працював над 15+ магазинами пожертв, віджетами й календарями, зокрема для foodwatch, Diakonie і FundraisingBox. Розробляв каталоги з контентом із WordPress, який вітрина отримує через REST API.",
+          cmsCaseDetail: "Працював над 15+ магазинами пожертв, віджетами й календарями, зокрема для foodwatch, Diakonie і FundraisingBox. Розробляв багатокрокові віджети на API FundraisingBox і магазини зі спільним кошиком, CRM і каталогами у WordPress. Працював над Tap2Give: безконтактні пожертви карткою, Apple Pay і Google Pay.",
           freiiCaseTitle: "freii для вебу, iOS та Android",
-          dmdBullet2: "Зробив SHS100 на WordPress із власною темою та ACF, а також працював над Vue-фронтендом для клієнтів партнерських компаній.",
+          dmdBullet2: "Зробив SHS100 на WordPress із власною темою та ACF, працював над Vue-фронтендом для партнерів.",
           jetBullet2: "Впровадив інтерфейси на Vue, які працюють із WordPress через REST API.",
           dataSkills: "Дані та інтеграції:",
           aiCaseTitle: "Процес розробки з AI-агентами",
           aiCaseDetail: "Налагодив роботу AI-агентів у розробці: пишу й уточнюю правила та документацію для кожного проєкту, ділю роботу на задачі з чіткими межами й критеріями приймання, а незалежні задачі запускаю паралельно. Перед релізом зміни мають пройти автоматизовані тести й рев’ю інженера.",
           productionCaseTitle: "Сервіси в продакшні",
-          productionCaseDetail: "Пакував сервіси в Docker і доставляв через GitHub Actions, а проблеми відстежував через Sentry, структуровані логи й health checks. Після запуску розбирав інциденти, оновлював залежності й адаптував інтеграції, коли провайдери змінювали свої API.",
-          zaepfleCaseTitle: "ZÄPFLE Weg, мобільний тур броварнею на React",
-          zaepfleCaseDetail: "Розробляв React-застосунок для інтерактивного туру Rothaus. Працює в браузері телефону з геолокацією.",
+          productionCaseDetail: "Пакував сервіси в Docker і доставляв через CI/CD на GitHub Actions, а проблеми відстежував через Sentry, структуровані логи й health checks. Після запуску розбирав інциденти, оновлював залежності й адаптував інтеграції, коли провайдери змінювали свої API.",
+          avantgardeCaseTitle: "Конфігуратор Avantgarde Acoustic",
+          avantgardeCaseDetail: "Розробив конфігуратор акустичних систем у реальному часі, напряму поєднаний з інтернет-магазином.",
+          zaepfleCaseTitle: "Інтерактивні проєкти для брендів, подій і медицини",
+          zaepfleCaseDetail: "Розробляв React-застосунок ZÄPFLE Weg для броварні Rothaus, мобільний тур із геолокацією. Працював над XR-туром IAA Mobility 2023, Dynamic Tours із персональними маршрутами й аналітикою в реальному часі для Hannover Messe 2025 та інтерактивним брендбуком Jägermeister (100 000+ активацій за 30 днів). Також працював над кризовою симуляцією OutEdge і щоденником для терапії HeroComKi (з LMU Klinikum München).",
           jetBullet3: "Працював над порталом електронних послуг Пенсійного фонду України.",
           projectsTitle: "Проєкти",
           projectsDetail: "Скриншоти й посилання на вибрані проєкти є в моєму портфоліо, разом із попередніми роботами:",
